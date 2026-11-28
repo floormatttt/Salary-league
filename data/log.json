@@ -1,4 +1,12 @@
 [
+{"ts":"2026-11-28T21:41:05.955Z","type":"Commissioner add","teams":"Houston","players":"Josh Okogie","details":"Reversed within the same sync; no changes","status":"No change"},
+{"ts":"2026-11-28T21:21:13.113Z","type":"Drop","teams":"Atlanta","players":"Josh Okogie","details":"Reversed within the same sync; no changes","status":"No change"},
+{"ts":"2026-11-28T21:20:55.680Z","type":"Drop","teams":"Atlanta","players":"Craig Porter Jr.","details":"contract → cap hold; added to ATL cap holds","status":"Cap hold created"},
+{"ts":"2026-11-28T21:20:46.473Z","type":"Trade","teams":"Atlanta ↔ Charlotte","players":"Atlanta gets: Josh Okogie, Craig Porter Jr.  |  Charlotte gets: Jose Alvarado","details":"","status":"Logged"},
+{"ts":"2026-11-28T20:10:01.553Z","type":"Drop","teams":"Atlanta","players":"Leonard Miller","details":"contract → cap hold; added to ATL cap holds","status":"Cap hold created"},
+{"ts":"2026-11-28T20:07:49.675Z","type":"Drop","teams":"Atlanta","players":"Otega Oweh","details":"contract → cap hold; added to ATL cap holds","status":"Cap hold created"},
+{"ts":"2026-11-28T19:52:04.750Z","type":"Trade","teams":"New York ↔ Utah","players":"New York gets: Jayden Quaintance  |  Utah gets: Ronald Holland II, 2028 1st (Indiana's)","details":"","status":"Logged"},
+{"ts":"2026-11-28T19:52:01.521Z","type":"Trade","teams":"Orlando ↔ Utah","players":"Orlando gets: Buddy Hield  |  Utah gets: 2029 2nd (Oklahoma City's)","details":"","status":"Logged"},
 {"ts":"2026-11-28T05:22:36.764Z","type":"Trade","teams":"Minnesota ↔ Houston","players":"Minnesota gets: Herbert Jones, 2027 2nd (own)  |  Houston gets: Quentin Grimes","details":"","status":"Logged"},
 {"ts":"2026-11-28T05:22:14.502Z","type":"Trade","teams":"Minnesota ↔ Los Angeles (C)","players":"Minnesota gets: Marvin Bagley III, 2027 1st (Dallas's), 2029 1st (Los Angeles (C)'s)  |  Los Angeles (C) gets: Jaime Jaquez Jr.","details":"","status":"Logged"},
 {"ts":"2026-11-28T03:47:27.967Z","type":"Trade","teams":"Atlanta ↔ Houston","players":"Atlanta gets: Jose Alvarado, Cody Williams, 2028 2nd (Dallas's)  |  Houston gets: Herbert Jones, Sam Hauser","details":"","status":"Logged"},
