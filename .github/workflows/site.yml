@@ -1,6 +1,8 @@
-# Sleeper sync every 5 minutes + deploy to GitHub Pages.
-#  - schedule / "Run sync now": run sync/sync.mjs; if league data changed, commit it and redeploy.
-#  - push to main (code changes, commissioner edits): redeploy.
+# Sleeper sync about every 5 minutes + deploy to GitHub Pages.
+#  - every run (schedule, "Sync now", push to main): run sync/sync.mjs; if league data changed, commit it.
+#  - deploy when data changed or on a push to main (code changes, commissioner edits).
+#  - GitHub runs the cron only every few hours, so each run starts the next one itself ~5 minutes later
+#    (the "next" job). The cron just restarts that chain if it ever breaks.
 # Commits made here with GITHUB_TOKEN don't trigger another run, so the sync job deploys itself.
 name: Sync and deploy
 
@@ -14,11 +16,11 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: write
   id-token: write
 
 jobs:
   sync:
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     # one sync at a time (a newer waiting sync replaces an older waiting one)
@@ -83,3 +85,19 @@ jobs:
       - id: retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+  # wait, then start the next sync. If a newer run already exists (a push or "Sync now"), let that one carry on.
+  next:
+    needs: sync
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: sleep 240
+      - run: |
+          newer=$(gh run list --workflow site.yml --limit 20 --json databaseId,status             --jq "[.[] | select(.databaseId > ${{ github.run_id }} and .status != \"completed\")] | length")
+          if [ "$newer" != "0" ]; then echo "A newer run is going; it will start the next sync."; exit 0; fi
+          gh workflow run site.yml --ref main

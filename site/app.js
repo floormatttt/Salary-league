@@ -1708,9 +1708,9 @@ function adminSync() {
   var log = S.admin.log;
   if (!log) Admin.adminLog().then(function (r) { S.admin.log = r; if (S.admin.tab === "sync" && /^admin/.test(S.hash)) rerender(); },
     function (e) { S.admin.log = []; toast(e.message, true); });
-  return panel("Sleeper sync", '<div class="sync-card"><div class="sync-ic">' + icon("sync", 22) + '</div><div class="grow"><b>Runs every 5 minutes on GitHub</b>' +
+  return panel("Sleeper sync", '<div class="sync-card"><div class="sync-ic">' + icon("sync", 22) + '</div><div class="grow"><b>Syncs about every 5 minutes on GitHub</b>' +
       '<span class="muted small">Last change it made: ' + esc(S.L.lastSync ? when(S.L.lastSync) : "—") + "</span></div>" +
-      '<button class="btn pri" data-act="runSync">Run sync now</button></div>' +
+      '<button class="btn pri" data-act="runSync">Sync now</button></div>' +
       '<p class="muted small">GitHub sometimes runs it a few minutes late. <a href="https://github.com/' + esc(SITE.owner + "/" + SITE.repo) + '/actions" target="_blank" rel="noopener">See runs on GitHub</a></p>') +
     panel("Admin log", !log ? loading() : log.length ? '<div class="alog">' + log.slice(0, 200).map(function (r) {
       var d = new Date(r.ts);
