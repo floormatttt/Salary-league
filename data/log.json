@@ -1,4 +1,6 @@
 [
+{"ts":"2026-11-29T22:26:51.331Z","type":"Trade","teams":"New York ↔ Los Angeles (C)","players":"New York gets: D'Angelo Russell  |  Los Angeles (C) gets: Caris LeVert","details":"","status":"Logged"},
+{"ts":"2026-11-29T22:26:48.048Z","type":"Trade","teams":"Dallas ↔ Los Angeles (C)","players":"Dallas gets: Jake LaRavia, Keegan Murray  |  Los Angeles (C) gets: Brandin Podziemski","details":"","status":"Logged"},
 {"ts":"2026-11-29T22:26:06.734Z","type":"Trade","teams":"Atlanta ↔ Utah","players":"Atlanta gets: 2029 2nd (Oklahoma City's)  |  Utah gets: Ousmane Dieng, 2028 2nd (Dallas's)","details":"","status":"Logged"},
 {"ts":"2026-11-29T19:13:37.198Z","type":"Drop","teams":"Los Angeles (C)","players":"Chaney Johnson","details":"contract → cap hold; added to LAC cap holds","status":"Cap hold created"},
 {"ts":"2026-11-28T21:41:05.955Z","type":"Commissioner add","teams":"Houston","players":"Josh Okogie","details":"Reversed within the same sync; no changes","status":"No change"},
