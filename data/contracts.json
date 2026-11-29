@@ -30,7 +30,7 @@
   {"id":27,"n":"Nolan Traore","nba":"BKN","sal":[4,4,4,"RFA",null,null,null],"st":["","TO","TO","","","",""],"det":"Rookie"},
   {"id":28,"n":"Drake Powell","nba":"BKN","sal":[2,"RFA",null,null,null,null,null],"st":["","","","","","",""],"det":"Rookie"},
   {"id":29,"n":"Tyler Bilodeau","nba":"BKN","sal":[2,2,"RFA",null,null,null,null],"st":["","TO","","","","",""],"det":"Rookie"},
-  {"id":30,"n":"Chaney Johnson","nba":"BKN","sal":[2,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
+  {"id":30,"n":"Chaney Johnson (cap hold)","nba":"BKN","sal":[2,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
   {"id":31,"n":"Paul George","nba":"BOS","sal":[64.1,56.6,"UFA",null,null,null,null],"st":["","","","","","",""],"det":"DET Restructure"},
   {"id":32,"n":"Jayson Tatum","nba":"BOS","sal":[58.5,62.8,67.1,71.4,"UFA",null,null],"st":["MAX","MAX","MAX","PO","","",""],"det":""},
   {"id":33,"n":"Derrick White","nba":"BOS","sal":[30.3,32.6,34.8,"UFA",null,null,null],"st":["","","","","","",""],"det":""},
