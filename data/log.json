@@ -1,4 +1,5 @@
 [
+{"ts":"2026-12-03T01:53:15.664Z","type":"Commissioner add","teams":"Los Angeles (C)","players":"Jordan Hawkins","details":"New contract row in CHI block. Waiting on a commissioner","status":"⏳ Needs contract"},
 {"ts":"2026-11-29T22:26:51.331Z","type":"Trade","teams":"New York ↔ Los Angeles (C)","players":"New York gets: D'Angelo Russell  |  Los Angeles (C) gets: Caris LeVert","details":"","status":"Logged"},
 {"ts":"2026-11-29T22:26:48.048Z","type":"Trade","teams":"Dallas ↔ Los Angeles (C)","players":"Dallas gets: Jake LaRavia, Keegan Murray  |  Los Angeles (C) gets: Brandin Podziemski","details":"","status":"Logged"},
 {"ts":"2026-11-29T22:26:06.734Z","type":"Trade","teams":"Atlanta ↔ Utah","players":"Atlanta gets: 2029 2nd (Oklahoma City's)  |  Utah gets: Ousmane Dieng, 2028 2nd (Dallas's)","details":"","status":"Logged"},
