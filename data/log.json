@@ -1,4 +1,5 @@
 [
+{"ts":"2026-12-04T19:31:51.033Z","type":"Drop","teams":"New York","players":"Trayce Jackson-Davis","details":"contract → cap hold; added to NYK cap holds","status":"Cap hold created"},
 {"ts":"2026-12-04T17:14:05.759Z","type":"Commissioner add","teams":"Atlanta","players":"Leaky Black","details":"New contract row in SAC block. Waiting on a commissioner","status":"⏳ Needs contract"},
 {"ts":"2026-12-04T17:06:47.535Z","type":"Commissioner drop","teams":"Los Angeles (C)","players":"Leaky Black","details":"Reversed within the same sync; no changes","status":"No change"},
 {"ts":"2026-12-04T17:06:26.635Z","type":"Commissioner add","teams":"Los Angeles (C)","players":"Leaky Black","details":"Reversed within the same sync; no changes","status":"No change"},
