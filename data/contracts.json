@@ -379,6 +379,7 @@
   {"id":375,"n":"Jonathan Mogbo","nba":"SAC","sal":[2,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
   {"id":376,"n":"Maxime Raynaud","nba":"SAC","sal":[2,"RFA",null,null,null,null,null],"st":["","","","","","",""],"det":"Rookie"},
   {"id":377,"n":"Emanuel Sharp","nba":"SAC","sal":[2,2,"RFA",null,null,null,null],"st":["","TO","","","","",""],"det":"Rookie"},
+  {"n":"Leaky Black","nba":"SAC","sal":[null,null,null,null,null,null,null],"st":["","","","","","",""],"det":"PENDING — needs contract","id":482},
   {"id":378,"n":"De'Aaron Fox","nba":"SAS","sal":[43,43,43,43,"UFA",null,null],"st":["","","","","","",""],"det":""},
   {"id":379,"n":"Devin Vassell","nba":"SAS","sal":[27,24.7,27,"UFA",null,null,null],"st":["","","","","","",""],"det":""},
   {"id":380,"n":"Keldon Johnson","nba":"SAS","sal":[17.5,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
