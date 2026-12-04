@@ -77,7 +77,7 @@
   {"id":74,"n":"Leonard Miller (cap hold)","nba":"CHI","sal":[2.4,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":"Rookie"},
   {"id":75,"n":"Tobe Awaka","nba":"CHI","sal":[2,2,"RFA",null,null,null,null],"st":["","TO","","","","",""],"det":"Rookie"},
   {"id":76,"n":"Jaylin Sellers","nba":"CHI","sal":[2,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
-  {"n":"Jordan Hawkins","nba":"CHI","sal":[2,null,null,null,null,null,null],"st":["","","","","","",""],"det":"","id":481},
+  {"n":"Jordan Hawkins","nba":"CHI","sal":[2,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":"","id":481},
   {"id":77,"n":"James Harden","nba":"CLE","sal":[52.2,52.2,52.2,52.2,"UFA",null,null],"st":["","","","TO","","",""],"det":""},
   {"id":78,"n":"Donovan Mitchell","nba":"CLE","sal":[50.1,53.8,"UFA",null,null,null,null],"st":["MAX","PO","","","","",""],"det":""},
   {"id":79,"n":"Evan Mobley","nba":"CLE","sal":[30,30,30,"UFA",null,null,null],"st":["","","","","","",""],"det":""},
