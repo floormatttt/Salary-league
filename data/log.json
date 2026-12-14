@@ -1,4 +1,5 @@
 [
+{"ts":"2026-12-14T03:49:53.748Z","type":"Trade","teams":"Miami ↔ Minnesota","players":"Miami gets: Immanuel Quickley  |  Minnesota gets: Desmond Bane, 2027 1st (Orlando's)","details":"","status":"Logged"},
 {"ts":"2026-12-12T01:08:23.027Z","type":"Drop","teams":"New York","players":"Jonas Valančiūnas","details":"contract → cap hold; added to NYK cap holds","status":"Cap hold created"},
 {"ts":"2026-12-12T01:07:30.304Z","type":"Drop","teams":"New York","players":"Kevon Looney","details":"contract → cap hold; added to NYK cap holds","status":"Cap hold created"},
 {"ts":"2026-12-12T01:07:16.209Z","type":"Drop","teams":"New York","players":"Nae'Qwan Tomlin","details":"contract → cap hold; added to NYK cap holds","status":"Cap hold created"},
