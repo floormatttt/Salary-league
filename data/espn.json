@@ -48,7 +48,7 @@
   {"id":"5105571","name":"Henri Veesaar","team":"ATL","pos":"C","jersey":"13","ht":"7' 0\"","wt":"227 lbs","age":22,"dob":"2004-03-28T08:00Z","born":"Tallin, Estonia","college":"North Carolina","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5105571.png","inj":{"status":"Out","date":"2026-09-21T19:50Z"}}
 ],
 "aaronwiggins": [
-  {"id":"4397183","name":"Aaron Wiggins","team":"ATL","pos":"G","jersey":"2","ht":"6' 5\"","wt":"190 lbs","age":27,"dob":"1999-01-02T08:00Z","born":"Greensboro, NC","college":"Maryland","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4397183.png","inj":null}
+  {"id":"4397183","name":"Aaron Wiggins","team":"ATL","pos":"G","jersey":"2","ht":"6' 5\"","wt":"190 lbs","age":27,"dob":"1999-01-02T08:00Z","born":"Greensboro, NC","college":"Maryland","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4397183.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:43Z"}}
 ],
 "jalenwilson": [
   {"id":"4431714","name":"Jalen Wilson","team":"ATL","pos":"F","jersey":"22","ht":"6' 6\"","wt":"220 lbs","age":26,"dob":"2000-11-04T08:00Z","born":"Denton, TX","college":"Kansas","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431714.png","inj":null}
@@ -66,7 +66,7 @@
   {"id":"4277951","name":"Luka Garza","team":"BOS","pos":"C","jersey":"52","ht":"6' 10\"","wt":"243 lbs","age":27,"dob":"1998-12-27T08:00Z","born":"Washington, DC","college":"Iowa","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4277951.png","inj":null}
 ],
 "paulgeorge": [
-  {"id":"4251","name":"Paul George","team":"BOS","pos":"F","jersey":"13","ht":"6' 8\"","wt":"221 lbs","age":36,"dob":"1990-05-02T07:00Z","born":"Palmdale, CA","college":"Fresno State","exp":17,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4251.png","inj":{"status":"Out","date":"2026-12-16T23:41Z"}}
+  {"id":"4251","name":"Paul George","team":"BOS","pos":"F","jersey":"13","ht":"6' 8\"","wt":"221 lbs","age":36,"dob":"1990-05-02T07:00Z","born":"Palmdale, CA","college":"Fresno State","exp":17,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4251.png","inj":null}
 ],
 "hugogonzalez": [
   {"id":"5175647","name":"Hugo Gonzalez","team":"BOS","pos":"G","jersey":"28","ht":"6' 6\"","wt":"205 lbs","age":20,"dob":"2006-02-05T08:00Z","born":"Madrid, Spain","college":"","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5175647.png","inj":null}
@@ -81,7 +81,7 @@
   {"id":"5106283","name":"Dillon Mitchell","team":"BOS","pos":"F","jersey":"20","ht":"6' 8\"","wt":"210 lbs","age":23,"dob":"2003-10-03T07:00Z","born":"Tampa, FL","college":"St. John's","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5106283.png","inj":null}
 ],
 "paytonpritchard": [
-  {"id":"4066354","name":"Payton Pritchard","team":"BOS","pos":"G","jersey":"11","ht":"6' 2\"","wt":"211 lbs","age":28,"dob":"1998-01-28T08:00Z","born":"West Linn, OR","college":"Oregon","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066354.png","inj":{"status":"Out","date":"2026-12-17T00:12Z"}}
+  {"id":"4066354","name":"Payton Pritchard","team":"BOS","pos":"G","jersey":"11","ht":"6' 2\"","wt":"211 lbs","age":28,"dob":"1998-01-28T08:00Z","born":"West Linn, OR","college":"Oregon","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066354.png","inj":{"status":"Out","date":"2026-12-17T22:14Z"}}
 ],
 "neemiasqueta": [
   {"id":"4397424","name":"Neemias Queta","team":"BOS","pos":"C","jersey":"88","ht":"7' 0\"","wt":"260 lbs","age":27,"dob":"1999-07-13T07:00Z","born":"Barreiro, Portugal","college":"Utah State","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4397424.png","inj":null}
@@ -90,7 +90,7 @@
   {"id":"4351852","name":"Mitchell Robinson","team":"BOS","pos":"C","jersey":"4","ht":"7' 0\"","wt":"240 lbs","age":28,"dob":"1998-04-01T08:00Z","born":"Pensacola, FL","college":"","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4351852.png","inj":null}
 ],
 "baylorscheierman": [
-  {"id":"4593841","name":"Baylor Scheierman","team":"BOS","pos":"G","jersey":"55","ht":"6' 6\"","wt":"213 lbs","age":26,"dob":"2000-09-26T07:00Z","born":"Aurora, NE","college":"Creighton","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4593841.png","inj":null}
+  {"id":"4593841","name":"Baylor Scheierman","team":"BOS","pos":"G","jersey":"55","ht":"6' 6\"","wt":"213 lbs","age":26,"dob":"2000-09-26T07:00Z","born":"Aurora, NE","college":"Creighton","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4593841.png","inj":{"status":"Day-To-Day","date":"2026-12-17T22:17Z"}}
 ],
 "jaysontatum": [
   {"id":"4065648","name":"Jayson Tatum","team":"BOS","pos":"F","jersey":"0","ht":"6' 8\"","wt":"224 lbs","age":28,"dob":"1998-03-03T08:00Z","born":"Saint Louis, MO","college":"Duke","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4065648.png","inj":null}
@@ -99,7 +99,7 @@
   {"id":"4683689","name":"Jordan Walsh","team":"BOS","pos":"G","jersey":"27","ht":"6' 7\"","wt":"208 lbs","age":22,"dob":"2004-03-03T08:00Z","born":"Desoto, TX","college":"Arkansas","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683689.png","inj":null}
 ],
 "derrickwhite": [
-  {"id":"3078576","name":"Derrick White","team":"BOS","pos":"G","jersey":"9","ht":"6' 4\"","wt":"200 lbs","age":32,"dob":"1994-07-02T07:00Z","born":"Parker, CO","college":"Colorado","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3078576.png","inj":{"status":"Out","date":"2026-12-16T17:52Z"}}
+  {"id":"3078576","name":"Derrick White","team":"BOS","pos":"G","jersey":"9","ht":"6' 4\"","wt":"200 lbs","age":32,"dob":"1994-07-02T07:00Z","born":"Parker, CO","college":"Colorado","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3078576.png","inj":null}
 ],
 "amariwilliams": [
   {"id":"4702745","name":"Amari Williams","team":"BOS","pos":"F","jersey":"77","ht":"7' 0\"","wt":"262 lbs","age":24,"dob":"2002-01-28T08:00Z","born":"Nottingham, England","college":"Kentucky","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4702745.png","inj":null}
@@ -129,13 +129,13 @@
   {"id":"3907823","name":"Terance Mann","team":"NOP","pos":"G","jersey":"3","ht":"6' 6\"","wt":"215 lbs","age":30,"dob":"1996-10-18T07:00Z","born":"Brooklyn, NY","college":"Florida State","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3907823.png","inj":null}
 ],
 "bennedictmathurin": [
-  {"id":"4683634","name":"Bennedict Mathurin","team":"NOP","pos":"G","jersey":"24","ht":"6' 5\"","wt":"210 lbs","age":24,"dob":"2002-06-19T07:00Z","born":"Montreal, PQ","college":"Arizona","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683634.png","inj":{"status":"Out","date":"2026-12-15T23:11Z"}}
+  {"id":"4683634","name":"Bennedict Mathurin","team":"NOP","pos":"G","jersey":"24","ht":"6' 5\"","wt":"210 lbs","age":24,"dob":"2002-06-19T07:00Z","born":"Montreal, PQ","college":"Arizona","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683634.png","inj":{"status":"Out","date":"2026-12-17T20:37Z"}}
 ],
 "karlomatkovic": [
-  {"id":"4997538","name":"Karlo Matkovic","team":"NOP","pos":"F","jersey":"17","ht":"6' 10\"","wt":"231 lbs","age":25,"dob":"2001-03-30T08:00Z","born":"","college":"","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4997538.png","inj":{"status":"Out","date":"2026-12-15T23:14Z"}}
+  {"id":"4997538","name":"Karlo Matkovic","team":"NOP","pos":"F","jersey":"17","ht":"6' 10\"","wt":"231 lbs","age":25,"dob":"2001-03-30T08:00Z","born":"","college":"","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4997538.png","inj":{"status":"Out","date":"2026-12-17T20:34Z"}}
 ],
 "brycemcgowens": [
-  {"id":"4576086","name":"Bryce McGowens","team":"NOP","pos":"G","jersey":"11","ht":"6' 6\"","wt":"190 lbs","age":24,"dob":"2002-11-08T08:00Z","born":"Pendleton, SC","college":"Nebraska","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4576086.png","inj":null}
+  {"id":"4576086","name":"Bryce McGowens","team":"NOP","pos":"G","jersey":"11","ht":"6' 6\"","wt":"190 lbs","age":24,"dob":"2002-11-08T08:00Z","born":"Pendleton, SC","college":"Nebraska","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4576086.png","inj":{"status":"Day-To-Day","date":"2026-12-17T20:32Z"}}
 ],
 "yvesmissi": [
   {"id":"5061589","name":"Yves Missi","team":"NOP","pos":"C","jersey":"21","ht":"6' 11\"","wt":"235 lbs","age":22,"dob":"2004-05-14T07:00Z","born":"Yaounde, Cameroon","college":"Baylor","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5061589.png","inj":null}
@@ -171,7 +171,7 @@
   {"id":"4066650","name":"Zach Collins","team":"CHI","pos":"F","jersey":"12","ht":"6' 9\"","wt":"250 lbs","age":29,"dob":"1997-11-19T08:00Z","born":"Las Vegas, NV","college":"Gonzaga","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066650.png","inj":null}
 ],
 "noaessengue": [
-  {"id":"5242496","name":"Noa Essengue","team":"CHI","pos":"F","jersey":"2","ht":"6' 11\"","wt":"206 lbs","age":19,"dob":"2006-12-18T08:00Z","born":"Orleans, France","college":"","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5242496.png","inj":null}
+  {"id":"5242496","name":"Noa Essengue","team":"CHI","pos":"F","jersey":"2","ht":"6' 11\"","wt":"206 lbs","age":19,"dob":"2006-12-18T08:00Z","born":"Orleans, France","college":"","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5242496.png","inj":{"status":"Day-To-Day","date":"2026-12-17T18:33Z"}}
 ],
 "joshgiddey": [
   {"id":"4871145","name":"Josh Giddey","team":"CHI","pos":"G","jersey":"3","ht":"6' 7\"","wt":"216 lbs","age":24,"dob":"2002-10-10T07:00Z","born":"","college":"","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4871145.png","inj":null}
@@ -282,7 +282,7 @@
   {"id":"4896372","name":"Walter Clayton Jr.","team":"DAL","pos":"G","jersey":"1","ht":"6' 4\"","wt":"195 lbs","age":23,"dob":"2003-03-06T08:00Z","born":"Lake Wales, FL","college":"Florida","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4896372.png","inj":null}
 ],
 "sergiodelarrea": [
-  {"id":"5279129","name":"Sergio de Larrea","team":"DAL","pos":"F","jersey":"55","ht":"6' 7\"","wt":"202 lbs","age":21,"dob":"2005-12-04T08:00Z","born":"Valladolid, Spain","college":"","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5279129.png","inj":{"status":"Out","date":"2026-12-16T17:41Z"}}
+  {"id":"5279129","name":"Sergio de Larrea","team":"DAL","pos":"F","jersey":"55","ht":"6' 7\"","wt":"202 lbs","age":21,"dob":"2005-12-04T08:00Z","born":"Valladolid, Spain","college":"","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5279129.png","inj":{"status":"Out","date":"2026-12-17T22:33Z"}}
 ],
 "cooperflagg": [
   {"id":"5041939","name":"Cooper Flagg","team":"DAL","pos":"F","jersey":"32","ht":"6' 9\"","wt":"205 lbs","age":19,"dob":"2006-12-21T08:00Z","born":"Newport, ME","college":"Duke","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5041939.png","inj":null}
@@ -291,16 +291,16 @@
   {"id":"4278049","name":"Daniel Gafford","team":"DAL","pos":"F","jersey":"21","ht":"6' 10\"","wt":"265 lbs","age":28,"dob":"1998-10-01T07:00Z","born":"El Dorado, AR","college":"Arkansas","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4278049.png","inj":null}
 ],
 "jetthoward": [
-  {"id":"5105806","name":"Jett Howard","team":"DAL","pos":"G","jersey":"9","ht":"6' 8\"","wt":"215 lbs","age":23,"dob":"2003-09-14T07:00Z","born":"Miami, FL","college":"Michigan","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5105806.png","inj":{"status":"Out","date":"2026-12-16T17:46Z"}}
+  {"id":"5105806","name":"Jett Howard","team":"DAL","pos":"G","jersey":"9","ht":"6' 8\"","wt":"215 lbs","age":23,"dob":"2003-09-14T07:00Z","born":"Miami, FL","college":"Michigan","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5105806.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:17Z"}}
 ],
 "kyrieirving": [
-  {"id":"6442","name":"Kyrie Irving","team":"DAL","pos":"G","jersey":"11","ht":"6' 2\"","wt":"195 lbs","age":34,"dob":"1992-03-23T08:00Z","born":"Melbourne, VIC","college":"Duke","exp":15,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6442.png","inj":null}
+  {"id":"6442","name":"Kyrie Irving","team":"DAL","pos":"G","jersey":"11","ht":"6' 2\"","wt":"195 lbs","age":34,"dob":"1992-03-23T08:00Z","born":"Melbourne, VIC","college":"Duke","exp":15,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6442.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:16Z"}}
 ],
 "morezjohnson": [
   {"id":"4873153","name":"Morez Johnson Jr.","team":"DAL","pos":"F","jersey":"14","ht":"6' 9\"","wt":"250 lbs","age":20,"dob":"2006-01-25T08:00Z","born":"Riverdale, IL","college":"Michigan","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4873153.png","inj":null}
 ],
 "tobilawal": [
-  {"id":"5106040","name":"Tobi Lawal","team":"DAL","pos":"F","jersey":"33","ht":"6' 8\"","wt":"215 lbs","age":23,"dob":"2003-05-01T07:00Z","born":"London, England","college":"Virginia Tech","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5106040.png","inj":{"status":"Out","date":"2026-12-16T21:52Z"}}
+  {"id":"5106040","name":"Tobi Lawal","team":"DAL","pos":"F","jersey":"33","ht":"6' 8\"","wt":"215 lbs","age":23,"dob":"2003-05-01T07:00Z","born":"London, England","college":"Virginia Tech","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5106040.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:17Z"}}
 ],
 "derecklively": [
   {"id":"4683688","name":"Dereck Lively II","team":"DAL","pos":"C","jersey":"2","ht":"7' 1\"","wt":"230 lbs","age":22,"dob":"2004-02-12T08:00Z","born":"Philadelphia, PA","college":"Duke","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683688.png","inj":{"status":"Out","date":"2026-12-07T15:11Z"}}
@@ -336,10 +336,10 @@
   {"id":"4065813","name":"Alpha Diallo","team":"DEN","pos":"F","jersey":"11","ht":"6' 7\"","wt":"210 lbs","age":29,"dob":"1997-06-29T07:00Z","born":"New York, NY","college":"Providence","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4065813.png","inj":null}
 ],
 "krisdunn": [
-  {"id":"2991139","name":"Kris Dunn","team":"DEN","pos":"G","jersey":"","ht":"6' 3\"","wt":"205 lbs","age":32,"dob":"1994-03-18T08:00Z","born":"New London, CT","college":"Providence","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2991139.png","inj":null}
+  {"id":"2991139","name":"Kris Dunn","team":"DEN","pos":"G","jersey":"","ht":"6' 3\"","wt":"205 lbs","age":32,"dob":"1994-03-18T08:00Z","born":"New London, CT","college":"Providence","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2991139.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:44Z"}}
 ],
 "ruihachimura": [
-  {"id":"4066648","name":"Rui Hachimura","team":"DEN","pos":"F","jersey":"","ht":"6' 8\"","wt":"230 lbs","age":28,"dob":"1998-02-08T08:00Z","born":"Toyama, Japan","college":"Gonzaga","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066648.png","inj":null}
+  {"id":"4066648","name":"Rui Hachimura","team":"DEN","pos":"F","jersey":"","ht":"6' 8\"","wt":"230 lbs","age":28,"dob":"1998-02-08T08:00Z","born":"Toyama, Japan","college":"Gonzaga","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066648.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:44Z"}}
 ],
 "daronholmes": [
   {"id":"4433607","name":"DaRon Holmes II","team":"DEN","pos":"F","jersey":"14","ht":"6' 9\"","wt":"225 lbs","age":24,"dob":"2002-08-15T07:00Z","born":"Goodyear, AZ","college":"Dayton","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433607.png","inj":null}
@@ -360,7 +360,7 @@
   {"id":"3135046","name":"Tyus Jones","team":"DEN","pos":"G","jersey":"5","ht":"6' 0\"","wt":"196 lbs","age":30,"dob":"1996-05-10T07:00Z","born":"Burnsville, MN","college":"Duke","exp":12,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3135046.png","inj":null}
 ],
 "derrickjones": [
-  {"id":"3936099","name":"Derrick Jones Jr.","team":"DEN","pos":"F","jersey":"","ht":"6' 6\"","wt":"210 lbs","age":29,"dob":"1997-02-15T08:00Z","born":"Chester, PA","college":"UNLV","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3936099.png","inj":null}
+  {"id":"3936099","name":"Derrick Jones Jr.","team":"DEN","pos":"F","jersey":"","ht":"6' 6\"","wt":"210 lbs","age":29,"dob":"1997-02-15T08:00Z","born":"Chester, PA","college":"UNLV","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3936099.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:44Z"}}
 ],
 "jamalmurray": [
   {"id":"3936299","name":"Jamal Murray","team":"DEN","pos":"G","jersey":"27","ht":"6' 4\"","wt":"215 lbs","age":29,"dob":"1997-02-23T08:00Z","born":"Kitchener, ON","college":"Kentucky","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3936299.png","inj":null}
@@ -384,7 +384,7 @@
   {"id":"4433621","name":"Jalen Duren","team":"DET","pos":"C","jersey":"0","ht":"6' 10\"","wt":"250 lbs","age":23,"dob":"2003-11-18T08:00Z","born":"Sharon Hill, PA","college":"Memphis","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433621.png","inj":null}
 ],
 "javontegreen": [
-  {"id":"2596112","name":"Javonte Green","team":"DET","pos":"G","jersey":"31","ht":"6' 5\"","wt":"205 lbs","age":33,"dob":"1993-07-23T07:00Z","born":"Petersburg, VA","college":"Radford","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2596112.png","inj":{"status":"Out","date":"2026-12-15T22:15Z"}}
+  {"id":"2596112","name":"Javonte Green","team":"DET","pos":"G","jersey":"31","ht":"6' 5\"","wt":"205 lbs","age":33,"dob":"1993-07-23T07:00Z","born":"Petersburg, VA","college":"Radford","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2596112.png","inj":{"status":"Out","date":"2026-12-17T22:07Z"}}
 ],
 "elijahharkless": [
   {"id":"4397449","name":"Elijah Harkless","team":"DET","pos":"G","jersey":"94","ht":"6' 3\"","wt":"195 lbs","age":26,"dob":"2000-02-03T08:00Z","born":"San Bernardino, CA","college":"UNLV","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4397449.png","inj":null}
@@ -399,7 +399,7 @@
   {"id":"5107199","name":"Daniss Jenkins","team":"DET","pos":"G","jersey":"24","ht":"6' 4\"","wt":"165 lbs","age":25,"dob":"2001-08-17T07:00Z","born":"Dallas, TX","college":"St. John's","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5107199.png","inj":null}
 ],
 "isaiahjoe": [
-  {"id":"4395702","name":"Isaiah Joe","team":"DET","pos":"G","jersey":"17","ht":"6' 4\"","wt":"165 lbs","age":27,"dob":"1999-07-02T07:00Z","born":"Fort Smith, AR","college":"Arkansas","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395702.png","inj":{"status":"Out","date":"2026-12-16T23:08Z"}}
+  {"id":"4395702","name":"Isaiah Joe","team":"DET","pos":"G","jersey":"17","ht":"6' 4\"","wt":"165 lbs","age":27,"dob":"1999-07-02T07:00Z","born":"Fort Smith, AR","college":"Arkansas","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395702.png","inj":{"status":"Day-To-Day","date":"2026-12-17T22:10Z"}}
 ],
 "isaacjones": [
   {"id":"5107818","name":"Isaac Jones","team":"DET","pos":"C","jersey":"13","ht":"6' 8\"","wt":"245 lbs","age":26,"dob":"2000-07-11T07:00Z","born":"Spanaway, WA","college":"Washington State","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5107818.png","inj":null}
@@ -417,7 +417,7 @@
   {"id":"2990962","name":"Taurean Prince","team":"DET","pos":"F","jersey":"12","ht":"6' 6\"","wt":"218 lbs","age":32,"dob":"1994-03-22T08:00Z","born":"San Marcos, TX","college":"Baylor","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2990962.png","inj":{"status":"Out","date":"2026-11-24T18:33Z"}}
 ],
 "paulreed": [
-  {"id":"4278562","name":"Paul Reed","team":"DET","pos":"F","jersey":"7","ht":"6' 9\"","wt":"210 lbs","age":27,"dob":"1999-06-14T07:00Z","born":"Orlando, FL","college":"DePaul","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4278562.png","inj":{"status":"Out","date":"2026-12-15T22:16Z"}}
+  {"id":"4278562","name":"Paul Reed","team":"DET","pos":"F","jersey":"7","ht":"6' 9\"","wt":"210 lbs","age":27,"dob":"1999-06-14T07:00Z","born":"Orlando, FL","college":"DePaul","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4278562.png","inj":{"status":"Out","date":"2026-12-17T22:13Z"}}
 ],
 "duncanrobinson": [
   {"id":"3157465","name":"Duncan Robinson","team":"DET","pos":"F","jersey":"55","ht":"6' 7\"","wt":"215 lbs","age":32,"dob":"1994-04-22T07:00Z","born":"York, ME","college":"Michigan","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3157465.png","inj":null}
@@ -438,10 +438,10 @@
   {"id":"4433149","name":"LJ Cryer","team":"GSW","pos":"G","jersey":"18","ht":"6' 0\"","wt":"200 lbs","age":25,"dob":"2001-10-09T07:00Z","born":"Katy, TX","college":"Houston","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433149.png","inj":null}
 ],
 "stephencurry": [
-  {"id":"3975","name":"Stephen Curry","team":"GSW","pos":"G","jersey":"30","ht":"6' 2\"","wt":"185 lbs","age":38,"dob":"1988-03-14T08:00Z","born":"Akron, OH","college":"Davidson","exp":18,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3975.png","inj":{"status":"Out","date":"2026-12-16T21:34Z"}}
+  {"id":"3975","name":"Stephen Curry","team":"GSW","pos":"G","jersey":"30","ht":"6' 2\"","wt":"185 lbs","age":38,"dob":"1988-03-14T08:00Z","born":"Akron, OH","college":"Davidson","exp":18,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3975.png","inj":{"status":"Day-To-Day","date":"2026-12-17T21:35Z"}}
 ],
 "draymondgreen": [
-  {"id":"6589","name":"Draymond Green","team":"GSW","pos":"F","jersey":"23","ht":"6' 6\"","wt":"230 lbs","age":36,"dob":"1990-03-04T08:00Z","born":"Saginaw, MI","college":"Michigan State","exp":15,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6589.png","inj":null}
+  {"id":"6589","name":"Draymond Green","team":"GSW","pos":"F","jersey":"23","ht":"6' 6\"","wt":"230 lbs","age":36,"dob":"1990-03-04T08:00Z","born":"Saginaw, MI","college":"Michigan State","exp":15,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6589.png","inj":{"status":"Day-To-Day","date":"2026-12-17T21:51Z"}}
 ],
 "alhorford": [
   {"id":"3213","name":"Al Horford","team":"GSW","pos":"C","jersey":"20","ht":"6' 8\"","wt":"240 lbs","age":40,"dob":"1986-06-03T07:00Z","born":"Puerto Plata, Dominican Republic","college":"Florida","exp":20,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3213.png","inj":null}
@@ -456,7 +456,7 @@
   {"id":"4897449","name":"Malevy Leons","team":"GSW","pos":"F","jersey":"33","ht":"6' 9\"","wt":"203 lbs","age":27,"dob":"1999-09-23T07:00Z","born":"IJmuiden, Netherlands","college":"Bradley","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4897449.png","inj":null}
 ],
 "deanthonymelton": [
-  {"id":"4066436","name":"De'Anthony Melton","team":"GSW","pos":"G","jersey":"8","ht":"6' 2\"","wt":"200 lbs","age":28,"dob":"1998-05-28T07:00Z","born":"North Hollywood, CA","college":"USC","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066436.png","inj":{"status":"Out","date":"2026-12-16T23:38Z"}}
+  {"id":"4066436","name":"De'Anthony Melton","team":"GSW","pos":"G","jersey":"8","ht":"6' 2\"","wt":"200 lbs","age":28,"dob":"1998-05-28T07:00Z","born":"North Hollywood, CA","college":"USC","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066436.png","inj":{"status":"Day-To-Day","date":"2026-12-17T21:48Z"}}
 ],
 "mosesmoody": [
   {"id":"4432171","name":"Moses Moody","team":"GSW","pos":"G","jersey":"4","ht":"6' 5\"","wt":"211 lbs","age":24,"dob":"2002-05-31T07:00Z","born":"Little Rock, AR","college":"Arkansas","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432171.png","inj":{"status":"Out","date":"2026-12-11T01:09Z"}}
@@ -483,7 +483,7 @@
   {"id":"4397040","name":"Brandon Williams","team":"GSW","pos":"G","jersey":"12","ht":"6' 1\"","wt":"190 lbs","age":27,"dob":"1999-11-22T08:00Z","born":"Los Angeles, CA","college":"Arizona","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4397040.png","inj":null}
 ],
 "stevenadams": [
-  {"id":"2991235","name":"Steven Adams","team":"HOU","pos":"C","jersey":"12","ht":"6' 11\"","wt":"265 lbs","age":33,"dob":"1993-07-20T07:00Z","born":"Rotorua, New Zealand","college":"Pittsburgh","exp":14,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2991235.png","inj":null}
+  {"id":"2991235","name":"Steven Adams","team":"HOU","pos":"C","jersey":"12","ht":"6' 11\"","wt":"265 lbs","age":33,"dob":"1993-07-20T07:00Z","born":"Rotorua, New Zealand","college":"Pittsburgh","exp":14,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2991235.png","inj":{"status":"Day-To-Day","date":"2026-12-17T23:17Z"}}
 ],
 "bogdanbogdanovic": [
   {"id":"3037789","name":"Bogdan Bogdanovic","team":"HOU","pos":"G","jersey":"31","ht":"6' 5\"","wt":"225 lbs","age":34,"dob":"1992-08-18T07:00Z","born":"Belgrade, Serbia","college":"","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3037789.png","inj":null}
@@ -537,10 +537,10 @@
   {"id":"4431752","name":"Kobe Brown","team":"IND","pos":"G","jersey":"24","ht":"6' 7\"","wt":"250 lbs","age":26,"dob":"2000-01-01T08:00Z","born":"Huntsville, AL","college":"Missouri","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431752.png","inj":null}
 ],
 "johnnyfurphy": [
-  {"id":"5157066","name":"Johnny Furphy","team":"IND","pos":"G","jersey":"12","ht":"6' 8\"","wt":"200 lbs","age":22,"dob":"2004-12-07T08:00Z","born":"Melbourne, VIC","college":"Kansas","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5157066.png","inj":{"status":"Out","date":"2026-12-16T16:24Z"}}
+  {"id":"5157066","name":"Johnny Furphy","team":"IND","pos":"G","jersey":"12","ht":"6' 8\"","wt":"200 lbs","age":22,"dob":"2004-12-07T08:00Z","born":"Melbourne, VIC","college":"Kansas","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5157066.png","inj":{"status":"Out","date":"2026-12-17T18:23Z"}}
 ],
 "tyresehaliburton": [
-  {"id":"4396993","name":"Tyrese Haliburton","team":"IND","pos":"G","jersey":"0","ht":"6' 5\"","wt":"185 lbs","age":26,"dob":"2000-02-29T08:00Z","born":"Oshkosh, WI","college":"Iowa State","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4396993.png","inj":{"status":"Day-To-Day","date":"2026-12-17T01:43Z"}}
+  {"id":"4396993","name":"Tyrese Haliburton","team":"IND","pos":"G","jersey":"0","ht":"6' 5\"","wt":"185 lbs","age":26,"dob":"2000-02-29T08:00Z","born":"Oshkosh, WI","college":"Iowa State","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4396993.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:42Z"}}
 ],
 "jayhuff": [
   {"id":"4065731","name":"Jay Huff","team":"IND","pos":"C","jersey":"32","ht":"7' 1\"","wt":"240 lbs","age":29,"dob":"1997-08-25T07:00Z","born":"Durham, NC","college":"Virginia","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4065731.png","inj":null}
@@ -597,7 +597,7 @@
   {"id":"4396907","name":"Darius Garland","team":"LAC","pos":"G","jersey":"10","ht":"6' 1\"","wt":"192 lbs","age":26,"dob":"2000-01-26T08:00Z","born":"Gary, IN","college":"Vanderbilt","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4396907.png","inj":null}
 ],
 "aarongordon": [
-  {"id":"3064290","name":"Aaron Gordon","team":"LAC","pos":"F","jersey":"","ht":"6' 8\"","wt":"235 lbs","age":31,"dob":"1995-09-16T07:00Z","born":"San Jose, CA","college":"Arizona","exp":13,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3064290.png","inj":null}
+  {"id":"3064290","name":"Aaron Gordon","team":"LAC","pos":"F","jersey":"","ht":"6' 8\"","wt":"235 lbs","age":31,"dob":"1995-09-16T07:00Z","born":"San Jose, CA","college":"Arizona","exp":13,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3064290.png","inj":{"status":"Out","date":"2026-12-17T22:15Z"}}
 ],
 "brandoningram": [
   {"id":"3913176","name":"Brandon Ingram","team":"LAC","pos":"F","jersey":"7","ht":"6' 8\"","wt":"190 lbs","age":29,"dob":"1997-09-02T07:00Z","born":"Kinston, NC","college":"Duke","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3913176.png","inj":null}
@@ -618,10 +618,10 @@
   {"id":"4396818","name":"Jordan Miller","team":"LAC","pos":"G","jersey":"22","ht":"6' 5\"","wt":"194 lbs","age":26,"dob":"2000-01-23T08:00Z","born":"Middleburg, VA","college":"Miami","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4396818.png","inj":{"status":"Out","date":"2026-08-26T20:04Z"}}
 ],
 "yanickonanniederhauser": [
-  {"id":"5108024","name":"Yanic Konan Niederhauser","team":"LAC","pos":"C","jersey":"14","ht":"6' 11\"","wt":"242 lbs","age":23,"dob":"2003-03-14T08:00Z","born":"Fraschels, Switzerland","college":"Penn State","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5108024.png","inj":{"status":"Out","date":"2026-12-16T15:57Z"}}
+  {"id":"5108024","name":"Yanic Konan Niederhauser","team":"LAC","pos":"C","jersey":"14","ht":"6' 11\"","wt":"242 lbs","age":23,"dob":"2003-03-14T08:00Z","born":"Fraschels, Switzerland","college":"Penn State","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5108024.png","inj":null}
 ],
 "zekennaji": [
-  {"id":"4431690","name":"Zeke Nnaji","team":"LAC","pos":"F","jersey":"","ht":"6' 10\"","wt":"240 lbs","age":25,"dob":"2001-01-09T08:00Z","born":"Lakeville, MN","college":"Arizona","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431690.png","inj":null}
+  {"id":"4431690","name":"Zeke Nnaji","team":"LAC","pos":"F","jersey":"","ht":"6' 10\"","wt":"240 lbs","age":25,"dob":"2001-01-09T08:00Z","born":"Lakeville, MN","college":"Arizona","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431690.png","inj":{"status":"Out","date":"2026-12-17T22:16Z"}}
 ],
 "jalenpickett": [
   {"id":"4398390","name":"Jalen Pickett","team":"LAC","pos":"G","jersey":"21","ht":"6' 2\"","wt":"202 lbs","age":27,"dob":"1999-10-22T07:00Z","born":"Rochester, NY","college":"Penn State","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4398390.png","inj":null}
@@ -639,13 +639,13 @@
   {"id":"4683935","name":"Blake Wesley","team":"LAC","pos":"G","jersey":"20","ht":"6' 4\"","wt":"190 lbs","age":23,"dob":"2003-03-16T08:00Z","born":"South Bend, IN","college":"Notre Dame","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683935.png","inj":null}
 ],
 "cameroncarr": [
-  {"id":"5113969","name":"Cameron Carr","team":"LAL","pos":"G","jersey":"43","ht":"6' 5\"","wt":"184 lbs","age":22,"dob":"2004-11-21T08:00Z","born":"Eden Prairie, MN","college":"Baylor","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5113969.png","inj":{"status":"Out","date":"2026-12-17T00:48Z"}}
+  {"id":"5113969","name":"Cameron Carr","team":"LAL","pos":"G","jersey":"43","ht":"6' 5\"","wt":"184 lbs","age":22,"dob":"2004-11-21T08:00Z","born":"Eden Prairie, MN","college":"Baylor","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5113969.png","inj":null}
 ],
 "carsoncooper": [
   {"id":"5105817","name":"Carson Cooper","team":"LAL","pos":"C","jersey":"","ht":"6' 11\"","wt":"245 lbs","age":22,"dob":"2004-04-09T07:00Z","born":"Jackson, MI","college":"Michigan State","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5105817.png","inj":null}
 ],
 "lukadoncic": [
-  {"id":"3945274","name":"Luka Doncic","team":"LAL","pos":"G","jersey":"77","ht":"6' 8\"","wt":"230 lbs","age":27,"dob":"1999-02-28T08:00Z","born":"Ljubljana, Slovenia","college":"","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3945274.png","inj":null}
+  {"id":"3945274","name":"Luka Doncic","team":"LAL","pos":"G","jersey":"77","ht":"6' 8\"","wt":"230 lbs","age":27,"dob":"1999-02-28T08:00Z","born":"Ljubljana, Slovenia","college":"","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3945274.png","inj":{"status":"Day-To-Day","date":"2026-12-17T23:10Z"}}
 ],
 "quentingrimes": [
   {"id":"4397014","name":"Quentin Grimes","team":"LAL","pos":"G","jersey":"5","ht":"6' 4\"","wt":"210 lbs","age":26,"dob":"2000-05-08T07:00Z","born":"The Woodlands, TX","college":"Houston","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4397014.png","inj":null}
@@ -654,7 +654,7 @@
   {"id":"4868423","name":"Jaden Hardy","team":"LAL","pos":"G","jersey":"7","ht":"6' 3\"","wt":"198 lbs","age":24,"dob":"2002-07-05T07:00Z","born":"Henderson, NV","college":"","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4868423.png","inj":null}
 ],
 "bronnyjames": [
-  {"id":"4683774","name":"Bronny James","team":"LAL","pos":"G","jersey":"9","ht":"6' 2\"","wt":"210 lbs","age":22,"dob":"2004-10-06T07:00Z","born":"Akron, OH","college":"USC","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683774.png","inj":{"status":"Out","date":"2026-12-15T23:09Z"}}
+  {"id":"4683774","name":"Bronny James","team":"LAL","pos":"G","jersey":"9","ht":"6' 2\"","wt":"210 lbs","age":22,"dob":"2004-10-06T07:00Z","born":"Akron, OH","college":"USC","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683774.png","inj":{"status":"Out","date":"2026-12-17T23:06Z"}}
 ],
 "arthurkaluma": [
   {"id":"4433599","name":"Arthur Kaluma","team":"LAL","pos":"F","jersey":"47","ht":"6' 6\"","wt":"223 lbs","age":24,"dob":"2002-03-01T08:00Z","born":"Glendale, AZ","college":"Texas","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433599.png","inj":null}
@@ -747,7 +747,7 @@
   {"id":"3059319","name":"Andrew Wiggins","team":"MIA","pos":"F","jersey":"22","ht":"6' 7\"","wt":"210 lbs","age":31,"dob":"1995-02-23T08:00Z","born":"Thornhill, ON","college":"Kansas","exp":13,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3059319.png","inj":null}
 ],
 "nateament": [
-  {"id":"5164559","name":"Nate Ament","team":"MIL","pos":"F","jersey":"15","ht":"6' 10\"","wt":"211 lbs","age":20,"dob":"2006-12-10T08:00Z","born":"Manassas, VA","college":"Tennessee","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5164559.png","inj":{"status":"Out","date":"2026-12-16T18:26Z"}}
+  {"id":"5164559","name":"Nate Ament","team":"MIL","pos":"F","jersey":"15","ht":"6' 10\"","wt":"211 lbs","age":20,"dob":"2006-12-10T08:00Z","born":"Manassas, VA","college":"Tennessee","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5164559.png","inj":{"status":"Day-To-Day","date":"2026-12-17T22:53Z"}}
 ],
 "braydenburries": [
   {"id":"5082206","name":"Brayden Burries","team":"MIL","pos":"G","jersey":"0","ht":"6' 4\"","wt":"215 lbs","age":21,"dob":"2005-09-18T07:00Z","born":"San Bernardino, CA","college":"Arizona","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5082206.png","inj":null}
@@ -759,19 +759,19 @@
   {"id":"4397475","name":"AJ Green","team":"MIL","pos":"G","jersey":"20","ht":"6' 4\"","wt":"190 lbs","age":27,"dob":"1999-09-27T07:00Z","born":"Cedar Falls, IA","college":"Northern Iowa","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4397475.png","inj":null}
 ],
 "tylerherro": [
-  {"id":"4395725","name":"Tyler Herro","team":"MIL","pos":"G","jersey":"11","ht":"6' 5\"","wt":"205 lbs","age":26,"dob":"2000-01-20T08:00Z","born":"Milwaukee, WI","college":"Kentucky","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395725.png","inj":null}
+  {"id":"4395725","name":"Tyler Herro","team":"MIL","pos":"G","jersey":"11","ht":"6' 5\"","wt":"205 lbs","age":26,"dob":"2000-01-20T08:00Z","born":"Milwaukee, WI","college":"Kentucky","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395725.png","inj":{"status":"Day-To-Day","date":"2026-12-18T00:05Z"}}
 ],
 "kasparasjakucionis": [
-  {"id":"5214640","name":"Kasparas Jakucionis","team":"MIL","pos":"G","jersey":"25","ht":"6' 5\"","wt":"205 lbs","age":20,"dob":"2006-05-29T07:00Z","born":"Vilnius, Lithuania","college":"Illinois","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5214640.png","inj":{"status":"Out","date":"2026-12-16T15:17Z"}}
+  {"id":"5214640","name":"Kasparas Jakucionis","team":"MIL","pos":"G","jersey":"25","ht":"6' 5\"","wt":"205 lbs","age":20,"dob":"2006-05-29T07:00Z","born":"Vilnius, Lithuania","college":"Illinois","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5214640.png","inj":null}
 ],
 "jaimejaquez": [
-  {"id":"4432848","name":"Jaime Jaquez Jr.","team":"MIL","pos":"F","jersey":"24","ht":"6' 6\"","wt":"230 lbs","age":25,"dob":"2001-02-18T08:00Z","born":"Camarillo, CA","college":"UCLA","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432848.png","inj":{"status":"Out","date":"2026-12-15T22:10Z"}}
+  {"id":"4432848","name":"Jaime Jaquez Jr.","team":"MIL","pos":"F","jersey":"24","ht":"6' 6\"","wt":"230 lbs","age":25,"dob":"2001-02-18T08:00Z","born":"Camarillo, CA","college":"UCLA","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432848.png","inj":{"status":"Out","date":"2026-12-17T22:54Z"}}
 ],
 "kamjones": [
   {"id":"4697268","name":"Kam Jones","team":"MIL","pos":"G","jersey":"19","ht":"6' 4\"","wt":"200 lbs","age":24,"dob":"2002-02-25T08:00Z","born":"Memphis, TN","college":"Marquette","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4697268.png","inj":null}
 ],
 "kylekuzma": [
-  {"id":"3134907","name":"Kyle Kuzma","team":"MIL","pos":"F","jersey":"18","ht":"6' 8\"","wt":"221 lbs","age":31,"dob":"1995-07-24T07:00Z","born":"Flint, MI","college":"Utah","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3134907.png","inj":{"status":"Out","date":"2026-12-17T00:28Z"}}
+  {"id":"3134907","name":"Kyle Kuzma","team":"MIL","pos":"F","jersey":"18","ht":"6' 8\"","wt":"221 lbs","age":31,"dob":"1995-07-24T07:00Z","born":"Flint, MI","college":"Utah","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3134907.png","inj":{"status":"Out","date":"2026-12-17T22:58Z"}}
 ],
 "carislevert": [
   {"id":"2991043","name":"Caris LeVert","team":"MIL","pos":"G","jersey":"12","ht":"6' 7\"","wt":"205 lbs","age":32,"dob":"1994-08-25T07:00Z","born":"Pickerington, OH","college":"Michigan","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2991043.png","inj":null}
@@ -828,10 +828,10 @@
   {"id":"3032976","name":"Rudy Gobert","team":"MIN","pos":"C","jersey":"27","ht":"7' 1\"","wt":"258 lbs","age":34,"dob":"1992-06-26T07:00Z","born":"France","college":"","exp":14,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3032976.png","inj":null}
 ],
 "boneshyland": [
-  {"id":"4592492","name":"Bones Hyland","team":"MIN","pos":"G","jersey":"8","ht":"6' 2\"","wt":"169 lbs","age":26,"dob":"2000-09-14T07:00Z","born":"Wilmington, DE","college":"VCU","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4592492.png","inj":{"status":"Out","date":"2026-12-17T01:49Z"}}
+  {"id":"4592492","name":"Bones Hyland","team":"MIN","pos":"G","jersey":"8","ht":"6' 2\"","wt":"169 lbs","age":26,"dob":"2000-09-14T07:00Z","born":"Wilmington, DE","college":"VCU","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4592492.png","inj":{"status":"Day-To-Day","date":"2026-12-17T23:10Z"}}
 ],
 "jonathankuminga": [
-  {"id":"4433247","name":"Jonathan Kuminga","team":"MIN","pos":"F","jersey":"24","ht":"6' 7\"","wt":"225 lbs","age":24,"dob":"2002-10-06T07:00Z","born":"Goma, Democratic Republic of Congo","college":"","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433247.png","inj":null}
+  {"id":"4433247","name":"Jonathan Kuminga","team":"MIN","pos":"F","jersey":"24","ht":"6' 7\"","wt":"225 lbs","age":24,"dob":"2002-10-06T07:00Z","born":"Goma, Democratic Republic of Congo","college":"","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433247.png","inj":{"status":"Day-To-Day","date":"2026-12-17T23:11Z"}}
 ],
 "treylyles": [
   {"id":"3136196","name":"Trey Lyles","team":"MIN","pos":"F","jersey":"41","ht":"6' 9\"","wt":"234 lbs","age":31,"dob":"1995-11-05T08:00Z","born":"Indianapolis, IN","college":"Kentucky","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3136196.png","inj":null}
@@ -843,7 +843,7 @@
   {"id":"4592979","name":"Zyon Pullin","team":"MIN","pos":"G","jersey":"15","ht":"6' 4\"","wt":"206 lbs","age":25,"dob":"2001-03-03T08:00Z","born":"Pleasant Hill, CA","college":"Florida","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4592979.png","inj":null}
 ],
 "terrenceshannon": [
-  {"id":"4432847","name":"Terrence Shannon Jr.","team":"MIN","pos":"G","jersey":"4","ht":"6' 6\"","wt":"215 lbs","age":26,"dob":"2000-07-30T07:00Z","born":"Chicago, IL","college":"Illinois","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432847.png","inj":{"status":"Out","date":"2026-12-16T19:21Z"}}
+  {"id":"4432847","name":"Terrence Shannon Jr.","team":"MIN","pos":"G","jersey":"4","ht":"6' 6\"","wt":"215 lbs","age":26,"dob":"2000-07-30T07:00Z","born":"Chicago, IL","college":"Illinois","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432847.png","inj":{"status":"Out","date":"2026-12-17T23:14Z"}}
 ],
 "codywilliams": [
   {"id":"4895758","name":"Cody Williams","team":"MIN","pos":"F","jersey":"9","ht":"6' 8\"","wt":"190 lbs","age":22,"dob":"2004-11-20T08:00Z","born":"Gilbert, AZ","college":"Colorado","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4895758.png","inj":null}
@@ -900,7 +900,7 @@
   {"id":"5279130","name":"Nolan Traore","team":"BKN","pos":"G","jersey":"10","ht":"6' 3\"","wt":"185 lbs","age":20,"dob":"2006-05-28T07:00Z","born":"Creteil, France","college":"","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5279130.png","inj":{"status":"Out","date":"2026-11-23T15:22Z"}}
 ],
 "moritzwagner": [
-  {"id":"3150844","name":"Moritz Wagner","team":"BKN","pos":"C","jersey":"13","ht":"6' 11\"","wt":"245 lbs","age":29,"dob":"1997-04-26T07:00Z","born":"Berlin, Germany","college":"Michigan","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3150844.png","inj":{"status":"Out","date":"2026-12-16T22:59Z"}}
+  {"id":"3150844","name":"Moritz Wagner","team":"BKN","pos":"C","jersey":"13","ht":"6' 11\"","wt":"245 lbs","age":29,"dob":"1997-04-26T07:00Z","born":"Berlin, Germany","college":"Michigan","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3150844.png","inj":{"status":"Out","date":"2026-12-17T21:04Z"}}
 ],
 "dannywolf": [
   {"id":"5107173","name":"Danny Wolf","team":"BKN","pos":"F","jersey":"2","ht":"6' 11\"","wt":"250 lbs","age":22,"dob":"2004-05-05T07:00Z","born":"Glencoe, IL","college":"Michigan","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5107173.png","inj":null}
@@ -927,7 +927,7 @@
   {"id":"5211983","name":"Pacome Dadiet","team":"NYK","pos":"F","jersey":"4","ht":"6' 9\"","wt":"210 lbs","age":21,"dob":"2005-07-27T07:00Z","born":"Aubagne, France","college":"","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5211983.png","inj":null}
 ],
 "mohameddiawara": [
-  {"id":"5289900","name":"Mohamed Diawara","team":"NYK","pos":"F","jersey":"51","ht":"6' 9\"","wt":"225 lbs","age":21,"dob":"2005-04-29T07:00Z","born":"Paris, France","college":"","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5289900.png","inj":{"status":"Out","date":"2026-12-15T22:52Z"}}
+  {"id":"5289900","name":"Mohamed Diawara","team":"NYK","pos":"F","jersey":"51","ht":"6' 9\"","wt":"225 lbs","age":21,"dob":"2005-04-29T07:00Z","born":"Paris, France","college":"","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5289900.png","inj":{"status":"Day-To-Day","date":"2026-12-17T14:55Z"}}
 ],
 "andredrummond": [
   {"id":"6585","name":"Andre Drummond","team":"NYK","pos":"C","jersey":"0","ht":"6' 11\"","wt":"279 lbs","age":33,"dob":"1993-08-10T07:00Z","born":"Mount Vernon, NY","college":"UConn","exp":15,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6585.png","inj":null}
@@ -1017,7 +1017,7 @@
   {"id":"5105637","name":"Adem Bona","team":"PHI","pos":"C","jersey":"30","ht":"6' 10\"","wt":"239 lbs","age":23,"dob":"2003-03-28T08:00Z","born":"Ebonyi State, Nigeria","college":"UCLA","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5105637.png","inj":null}
 ],
 "jaylenbrown": [
-  {"id":"3917376","name":"Jaylen Brown","team":"PHI","pos":"G","jersey":"7","ht":"6' 6\"","wt":"223 lbs","age":30,"dob":"1996-10-24T07:00Z","born":"Marietta, GA","college":"California","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3917376.png","inj":{"status":"Out","date":"2026-12-16T22:16Z"}}
+  {"id":"3917376","name":"Jaylen Brown","team":"PHI","pos":"G","jersey":"7","ht":"6' 6\"","wt":"223 lbs","age":30,"dob":"1996-10-24T07:00Z","born":"Marietta, GA","college":"California","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3917376.png","inj":null}
 ],
 "kentaviouscaldwellpope": [
   {"id":"2581018","name":"Kentavious Caldwell-Pope","team":"PHI","pos":"G","jersey":"1","ht":"6' 5\"","wt":"213 lbs","age":33,"dob":"1993-02-18T08:00Z","born":"Thomaston, GA","college":"Georgia","exp":14,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2581018.png","inj":null}
@@ -1047,7 +1047,7 @@
   {"id":"4431678","name":"Tyrese Maxey","team":"PHI","pos":"G","jersey":"0","ht":"6' 2\"","wt":"204 lbs","age":26,"dob":"2000-11-04T08:00Z","born":"Garland, TX","college":"Kentucky","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431678.png","inj":null}
 ],
 "labaronphilon": [
-  {"id":"4873090","name":"Labaron Philon Jr.","team":"PHI","pos":"G","jersey":"00","ht":"6' 3\"","wt":"179 lbs","age":21,"dob":"2005-11-24T08:00Z","born":"Mobile, AL","college":"Alabama","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4873090.png","inj":{"status":"Day-To-Day","date":"2026-12-16T22:14Z"}}
+  {"id":"4873090","name":"Labaron Philon Jr.","team":"PHI","pos":"G","jersey":"00","ht":"6' 3\"","wt":"179 lbs","age":21,"dob":"2005-11-24T08:00Z","born":"Mobile, AL","college":"Alabama","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4873090.png","inj":null}
 ],
 "rayanrupert": [
   {"id":"5099752","name":"Rayan Rupert","team":"PHI","pos":"G","jersey":"12","ht":"6' 7\"","wt":"207 lbs","age":22,"dob":"2004-05-31T07:00Z","born":"Paris, France","college":"","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5099752.png","inj":null}
@@ -1056,10 +1056,10 @@
   {"id":"4351851","name":"Anfernee Simons","team":"PHI","pos":"G","jersey":"5","ht":"6' 4\"","wt":"206 lbs","age":27,"dob":"1999-06-08T07:00Z","born":"Altamonte Springs, FL","college":"","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4351851.png","inj":null}
 ],
 "deanwade": [
-  {"id":"3912848","name":"Dean Wade","team":"PHI","pos":"F","jersey":"45","ht":"6' 9\"","wt":"223 lbs","age":30,"dob":"1996-11-20T08:00Z","born":"Wichita, KS","college":"Kansas State","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3912848.png","inj":{"status":"Out","date":"2026-12-16T22:14Z"}}
+  {"id":"3912848","name":"Dean Wade","team":"PHI","pos":"F","jersey":"45","ht":"6' 9\"","wt":"223 lbs","age":30,"dob":"1996-11-20T08:00Z","born":"Wichita, KS","college":"Kansas State","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3912848.png","inj":null}
 ],
 "jabariwalker": [
-  {"id":"4432446","name":"Jabari Walker","team":"PHI","pos":"F","jersey":"33","ht":"6' 7\"","wt":"240 lbs","age":24,"dob":"2002-07-30T07:00Z","born":"Inglewood, CA","college":"Colorado","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432446.png","inj":null}
+  {"id":"4432446","name":"Jabari Walker","team":"PHI","pos":"F","jersey":"33","ht":"6' 7\"","wt":"240 lbs","age":24,"dob":"2002-07-30T07:00Z","born":"Inglewood, CA","college":"Colorado","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432446.png","inj":{"status":"Day-To-Day","date":"2026-12-18T04:18Z"}}
 ],
 "devinbooker": [
   {"id":"3136193","name":"Devin Booker","team":"PHX","pos":"G","jersey":"15","ht":"6' 5\"","wt":"206 lbs","age":30,"dob":"1996-10-30T08:00Z","born":"Grand Rapids, MI","college":"Kentucky","exp":12,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3136193.png","inj":null}
@@ -1080,7 +1080,7 @@
   {"id":"5105977","name":"Rasheer Fleming","team":"PHX","pos":"F","jersey":"20","ht":"6' 9\"","wt":"240 lbs","age":22,"dob":"2004-07-10T07:00Z","born":"Camden, NJ","college":"Saint Joseph's","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5105977.png","inj":null}
 ],
 "collingillespie": [
-  {"id":"4278585","name":"Collin Gillespie","team":"PHX","pos":"G","jersey":"12","ht":"6' 1\"","wt":"195 lbs","age":27,"dob":"1999-06-25T07:00Z","born":"Huntingdon Valley, PA","college":"Villanova","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4278585.png","inj":{"status":"Out","date":"2026-12-15T22:23Z"}}
+  {"id":"4278585","name":"Collin Gillespie","team":"PHX","pos":"G","jersey":"12","ht":"6' 1\"","wt":"195 lbs","age":27,"dob":"1999-06-25T07:00Z","born":"Huntingdon Valley, PA","college":"Villanova","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4278585.png","inj":{"status":"Out","date":"2026-12-17T23:18Z"}}
 ],
 "jordangoodwin": [
   {"id":"4278402","name":"Jordan Goodwin","team":"PHX","pos":"G","jersey":"23","ht":"6' 3\"","wt":"215 lbs","age":28,"dob":"1998-10-23T07:00Z","born":"Centreville, IL","college":"Saint Louis","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4278402.png","inj":null}
@@ -1089,7 +1089,7 @@
   {"id":"4601023","name":"Oso Ighodaro","team":"PHX","pos":"F","jersey":"11","ht":"6' 11\"","wt":"235 lbs","age":24,"dob":"2002-07-14T07:00Z","born":"Chandler, AZ","college":"Marquette","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4601023.png","inj":null}
 ],
 "lukekennard": [
-  {"id":"3913174","name":"Luke Kennard","team":"PHX","pos":"G","jersey":"8","ht":"6' 5\"","wt":"206 lbs","age":30,"dob":"1996-06-24T07:00Z","born":"Middletown, OH","college":"Duke","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3913174.png","inj":{"status":"Out","date":"2026-12-17T05:01Z"}}
+  {"id":"3913174","name":"Luke Kennard","team":"PHX","pos":"G","jersey":"8","ht":"6' 5\"","wt":"206 lbs","age":30,"dob":"1996-06-24T07:00Z","born":"Middletown, OH","college":"Duke","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3913174.png","inj":{"status":"Out","date":"2026-12-18T05:01Z"}}
 ],
 "khamanmaluach": [
   {"id":"5203685","name":"Khaman Maluach","team":"PHX","pos":"C","jersey":"10","ht":"7' 2\"","wt":"250 lbs","age":20,"dob":"2006-09-14T07:00Z","born":"Rumbek, South Sudan","college":"Duke","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5203685.png","inj":null}
@@ -1098,7 +1098,7 @@
   {"id":"3907497","name":"Dejounte Murray","team":"PHX","pos":"G","jersey":"","ht":"6' 4\"","wt":"180 lbs","age":30,"dob":"1996-09-19T07:00Z","born":"Seattle, WA","college":"Washington","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3907497.png","inj":null}
 ],
 "koapeat": [
-  {"id":"5041953","name":"Koa Peat","team":"PHX","pos":"F","jersey":"18","ht":"6' 8\"","wt":"245 lbs","age":19,"dob":"2007-01-20T08:00Z","born":"Chandler, AZ","college":"Arizona","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5041953.png","inj":{"status":"Out","date":"2026-12-15T22:26Z"}}
+  {"id":"5041953","name":"Koa Peat","team":"PHX","pos":"F","jersey":"18","ht":"6' 8\"","wt":"245 lbs","age":19,"dob":"2007-01-20T08:00Z","born":"Chandler, AZ","college":"Arizona","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5041953.png","inj":{"status":"Out","date":"2026-12-17T23:27Z"}}
 ],
 "duopreath": [
   {"id":"4066268","name":"Duop Reath","team":"PHX","pos":"C","jersey":"26","ht":"6' 9\"","wt":"245 lbs","age":30,"dob":"1996-06-26T07:00Z","born":"Perth, WAS","college":"LSU","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066268.png","inj":null}
@@ -1110,7 +1110,7 @@
   {"id":"4431695","name":"Drew Timme","team":"PHX","pos":"F","jersey":"2","ht":"6' 10\"","wt":"235 lbs","age":26,"dob":"2000-09-09T07:00Z","born":"Richardson, TX","college":"Gonzaga","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431695.png","inj":null}
 ],
 "markwilliams": [
-  {"id":"4701232","name":"Mark Williams","team":"PHX","pos":"C","jersey":"25","ht":"7' 1\"","wt":"240 lbs","age":24,"dob":"2001-12-16T08:00Z","born":"Virginia Beach, VA","college":"Duke","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4701232.png","inj":{"status":"Out","date":"2026-09-11T16:03Z"}}
+  {"id":"4701232","name":"Mark Williams","team":"PHX","pos":"C","jersey":"25","ht":"7' 1\"","wt":"240 lbs","age":25,"dob":"2001-12-16T08:00Z","born":"Virginia Beach, VA","college":"Duke","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4701232.png","inj":{"status":"Out","date":"2026-09-11T16:03Z"}}
 ],
 "deniavdija": [
   {"id":"4683021","name":"Deni Avdija","team":"POR","pos":"F","jersey":"8","ht":"6' 8\"","wt":"228 lbs","age":25,"dob":"2001-01-03T08:00Z","born":"Tel Aviv, Israel","college":"","exp":7,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683021.png","inj":null}
@@ -1134,7 +1134,7 @@
   {"id":"4683678","name":"Scoot Henderson","team":"POR","pos":"G","jersey":"00","ht":"6' 3\"","wt":"207 lbs","age":22,"dob":"2004-02-03T08:00Z","born":"Marietta, GA","college":"","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4683678.png","inj":null}
 ],
 "jrueholiday": [
-  {"id":"3995","name":"Jrue Holiday","team":"POR","pos":"G","jersey":"5","ht":"6' 4\"","wt":"220 lbs","age":36,"dob":"1990-06-12T07:00Z","born":"Chatsworth, CA","college":"UCLA","exp":18,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3995.png","inj":{"status":"Out","date":"2026-12-16T21:54Z"}}
+  {"id":"3995","name":"Jrue Holiday","team":"POR","pos":"G","jersey":"5","ht":"6' 4\"","wt":"220 lbs","age":36,"dob":"1990-06-12T07:00Z","born":"Chatsworth, CA","college":"UCLA","exp":18,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3995.png","inj":{"status":"Out","date":"2026-12-17T22:30Z"}}
 ],
 "jaysonkent": [
   {"id":"4703889","name":"Jayson Kent","team":"POR","pos":"G","jersey":"29","ht":"6' 8\"","wt":"215 lbs","age":24,"dob":"2002-02-03T08:00Z","born":"Oak Forest, IL","college":"Texas","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4703889.png","inj":null}
@@ -1173,7 +1173,7 @@
   {"id":"4395650","name":"Leaky Black","team":"SAC","pos":"F","jersey":"19","ht":"6' 6\"","wt":"209 lbs","age":27,"dob":"1999-06-14T07:00Z","born":"Concord, NC","college":"North Carolina","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395650.png","inj":null}
 ],
 "dylancardwell": [
-  {"id":"4433174","name":"Dylan Cardwell","team":"SAC","pos":"C","jersey":"32","ht":"6' 10\"","wt":"255 lbs","age":24,"dob":"2001-12-16T08:00Z","born":"Augusta, GA","college":"Auburn","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433174.png","inj":null}
+  {"id":"4433174","name":"Dylan Cardwell","team":"SAC","pos":"C","jersey":"32","ht":"6' 10\"","wt":"255 lbs","age":25,"dob":"2001-12-16T08:00Z","born":"Augusta, GA","college":"Auburn","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433174.png","inj":null}
 ],
 "deandrehunter": [
   {"id":"4065732","name":"De'Andre Hunter","team":"SAC","pos":"F","jersey":"15","ht":"6' 7\"","wt":"221 lbs","age":29,"dob":"1997-12-02T08:00Z","born":"Philadelphia, PA","college":"Virginia","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4065732.png","inj":null}
@@ -1191,7 +1191,7 @@
   {"id":"4066262","name":"Malik Monk","team":"SAC","pos":"G","jersey":"0","ht":"6' 3\"","wt":"200 lbs","age":28,"dob":"1998-02-04T08:00Z","born":"Lepanto, AR","college":"Kentucky","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066262.png","inj":null}
 ],
 "keeganmurray": [
-  {"id":"4594327","name":"Keegan Murray","team":"SAC","pos":"F","jersey":"13","ht":"6' 8\"","wt":"225 lbs","age":26,"dob":"2000-08-19T07:00Z","born":"Cedar Rapids, IA","college":"Iowa","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4594327.png","inj":null}
+  {"id":"4594327","name":"Keegan Murray","team":"SAC","pos":"F","jersey":"13","ht":"6' 8\"","wt":"225 lbs","age":26,"dob":"2000-08-19T07:00Z","born":"Cedar Rapids, IA","college":"Iowa","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4594327.png","inj":{"status":"Out","date":"2026-12-17T22:52Z"}}
 ],
 "seanpedulla": [
   {"id":"4709131","name":"Sean Pedulla","team":"SAC","pos":"G","jersey":"3","ht":"6' 1\"","wt":"195 lbs","age":24,"dob":"2002-10-10T07:00Z","born":"Edmond, OK","college":"Ole Miss","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4709131.png","inj":null}
@@ -1239,7 +1239,7 @@
   {"id":"5037871","name":"Dylan Harper","team":"SAS","pos":"G","jersey":"2","ht":"6' 5\"","wt":"220 lbs","age":20,"dob":"2006-03-02T08:00Z","born":"Franklin Lakes, NJ","college":"Rutgers","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5037871.png","inj":null}
 ],
 "tobiasharris": [
-  {"id":"6440","name":"Tobias Harris","team":"SAS","pos":"F","jersey":"23","ht":"6' 8\"","wt":"230 lbs","age":34,"dob":"1992-07-15T07:00Z","born":"Dix Hills, NY","college":"Tennessee","exp":16,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6440.png","inj":{"status":"Out","date":"2026-12-16T18:48Z"}}
+  {"id":"6440","name":"Tobias Harris","team":"SAS","pos":"F","jersey":"23","ht":"6' 8\"","wt":"230 lbs","age":34,"dob":"1992-07-15T07:00Z","born":"Dix Hills, NY","college":"Tennessee","exp":16,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6440.png","inj":null}
 ],
 "keldonjohnson": [
   {"id":"4395723","name":"Keldon Johnson","team":"SAS","pos":"F","jersey":"3","ht":"6' 6\"","wt":"215 lbs","age":27,"dob":"1999-10-11T07:00Z","born":"South Hill, VA","college":"Kentucky","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395723.png","inj":{"status":"Out","date":"2026-12-10T16:22Z"}}
@@ -1248,7 +1248,7 @@
   {"id":"4713010","name":"David Jones Garcia","team":"SAS","pos":"F","jersey":"25","ht":"6' 4\"","wt":"215 lbs","age":25,"dob":"2001-11-24T08:00Z","born":"Santo Domingo, Dominican Republic","college":"Memphis","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4713010.png","inj":null}
 ],
 "lukekornet": [
-  {"id":"3064560","name":"Luke Kornet","team":"SAS","pos":"C","jersey":"7","ht":"7' 1\"","wt":"270 lbs","age":31,"dob":"1995-07-15T07:00Z","born":"Lantana, TX","college":"Vanderbilt","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3064560.png","inj":{"status":"Out","date":"2026-12-16T18:50Z"}}
+  {"id":"3064560","name":"Luke Kornet","team":"SAS","pos":"C","jersey":"7","ht":"7' 1\"","wt":"270 lbs","age":31,"dob":"1995-07-15T07:00Z","born":"Lantana, TX","college":"Vanderbilt","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3064560.png","inj":null}
 ],
 "jordanmclaughlin": [
   {"id":"3134916","name":"Jordan McLaughlin","team":"SAS","pos":"G","jersey":"0","ht":"6' 0\"","wt":"180 lbs","age":30,"dob":"1996-04-09T07:00Z","born":"Etiwanda, CA","college":"USC","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3134916.png","inj":null}
@@ -1269,7 +1269,7 @@
   {"id":"4684208","name":"Brooks Barnhizer","team":"OKC","pos":"F","jersey":"23","ht":"6' 6\"","wt":"226 lbs","age":24,"dob":"2002-03-02T08:00Z","born":"Lafayette, IN","college":"Northwestern","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4684208.png","inj":null}
 ],
 "alexcaruso": [
-  {"id":"2991350","name":"Alex Caruso","team":"OKC","pos":"G","jersey":"9","ht":"6' 5\"","wt":"186 lbs","age":32,"dob":"1994-02-28T08:00Z","born":"College Station, TX","college":"Texas A&M","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2991350.png","inj":{"status":"Day-To-Day","date":"2026-12-17T01:57Z"}}
+  {"id":"2991350","name":"Alex Caruso","team":"OKC","pos":"G","jersey":"9","ht":"6' 5\"","wt":"186 lbs","age":32,"dob":"1994-02-28T08:00Z","born":"College Station, TX","college":"Texas A&M","exp":10,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2991350.png","inj":{"status":"Out","date":"2026-12-17T22:25Z"}}
 ],
 "niqueclifford": [
   {"id":"4702384","name":"Nique Clifford","team":"OKC","pos":"G","jersey":"18","ht":"6' 5\"","wt":"175 lbs","age":24,"dob":"2002-02-09T08:00Z","born":"Colorado Springs, CO","college":"Colorado State","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4702384.png","inj":null}
@@ -1281,7 +1281,7 @@
   {"id":"4278073","name":"Shai Gilgeous-Alexander","team":"OKC","pos":"G","jersey":"2","ht":"6' 6\"","wt":"195 lbs","age":28,"dob":"1998-07-12T07:00Z","born":"Toronto, ON","college":"Kentucky","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4278073.png","inj":null}
 ],
 "isaiahhartenstein": [
-  {"id":"4222252","name":"Isaiah Hartenstein","team":"OKC","pos":"C","jersey":"55","ht":"7' 0\"","wt":"250 lbs","age":28,"dob":"1998-05-05T07:00Z","born":"Eugene, OR","college":"","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4222252.png","inj":{"status":"Out","date":"2026-12-17T00:22Z"}}
+  {"id":"4222252","name":"Isaiah Hartenstein","team":"OKC","pos":"C","jersey":"55","ht":"7' 0\"","wt":"250 lbs","age":28,"dob":"1998-05-05T07:00Z","born":"Eugene, OR","college":"","exp":9,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4222252.png","inj":null}
 ],
 "chetholmgren": [
   {"id":"4433255","name":"Chet Holmgren","team":"OKC","pos":"C","jersey":"7","ht":"7' 1\"","wt":"208 lbs","age":24,"dob":"2002-05-01T07:00Z","born":"Minneapolis, MN","college":"Gonzaga","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433255.png","inj":{"status":"Out","date":"2026-10-31T01:02Z"}}
@@ -1431,13 +1431,13 @@
   {"id":"2993874","name":"Kyle Anderson","team":"TOR","pos":"F","jersey":"12","ht":"6' 8\"","wt":"230 lbs","age":33,"dob":"1993-09-20T07:00Z","born":"Fairview, NJ","college":"UCLA","exp":13,"img":"https://a.espncdn.com/i/headshots/nba/players/full/2993874.png","inj":null}
 ],
 "scottiebarnes": [
-  {"id":"4433134","name":"Scottie Barnes","team":"TOR","pos":"F","jersey":"4","ht":"6' 8\"","wt":"237 lbs","age":25,"dob":"2001-08-01T07:00Z","born":"West Palm Beach, FL","college":"Florida State","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433134.png","inj":null}
+  {"id":"4433134","name":"Scottie Barnes","team":"TOR","pos":"F","jersey":"4","ht":"6' 8\"","wt":"237 lbs","age":25,"dob":"2001-08-01T07:00Z","born":"West Palm Beach, FL","college":"Florida State","exp":6,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4433134.png","inj":{"status":"Out","date":"2026-12-17T21:18Z"}}
 ],
 "rjbarrett": [
   {"id":"4395625","name":"RJ Barrett","team":"TOR","pos":"F","jersey":"9","ht":"6' 6\"","wt":"214 lbs","age":26,"dob":"2000-06-14T07:00Z","born":"Toronto, ON","college":"Duke","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395625.png","inj":null}
 ],
 "jamisonbattle": [
-  {"id":"4431893","name":"Jamison Battle","team":"TOR","pos":"F","jersey":"77","ht":"6' 7\"","wt":"220 lbs","age":25,"dob":"2001-05-10T07:00Z","born":"Robbinsdale, MN","college":"Ohio State","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431893.png","inj":{"status":"Out","date":"2026-12-16T23:13Z"}}
+  {"id":"4431893","name":"Jamison Battle","team":"TOR","pos":"F","jersey":"77","ht":"6' 7\"","wt":"220 lbs","age":25,"dob":"2001-05-10T07:00Z","born":"Robbinsdale, MN","college":"Ohio State","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431893.png","inj":{"status":"Day-To-Day","date":"2026-12-17T21:20Z"}}
 ],
 "natebittle": [
   {"id":"4432586","name":"Nate Bittle","team":"TOR","pos":"C","jersey":"12","ht":"7' 0\"","wt":"250 lbs","age":23,"dob":"2003-06-03T07:00Z","born":"Central Point, OR","college":"Oregon","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4432586.png","inj":null}
@@ -1452,16 +1452,16 @@
   {"id":"4431684","name":"Trayce Jackson-Davis","team":"TOR","pos":"F","jersey":"32","ht":"6' 9\"","wt":"245 lbs","age":26,"dob":"2000-02-22T08:00Z","born":"Greenwood, IN","college":"Indiana","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431684.png","inj":{"status":"Out","date":"2026-12-07T15:38Z"}}
 ],
 "kawhileonard": [
-  {"id":"6450","name":"Kawhi Leonard","team":"TOR","pos":"F","jersey":"2","ht":"6' 6\"","wt":"225 lbs","age":35,"dob":"1991-06-29T07:00Z","born":"Los Angeles, CA","college":"San Diego State","exp":16,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6450.png","inj":{"status":"Out","date":"2026-12-15T15:07Z"}}
+  {"id":"6450","name":"Kawhi Leonard","team":"TOR","pos":"F","jersey":"2","ht":"6' 6\"","wt":"225 lbs","age":35,"dob":"1991-06-29T07:00Z","born":"Los Angeles, CA","college":"San Diego State","exp":16,"img":"https://a.espncdn.com/i/headshots/nba/players/full/6450.png","inj":{"status":"Out","date":"2026-12-17T19:26Z"}}
 ],
 "alijahmartin": [
   {"id":"4702656","name":"Alijah Martin","team":"TOR","pos":"G","jersey":"55","ht":"6' 2\"","wt":"212 lbs","age":24,"dob":"2001-12-26T08:00Z","born":"Summit, MS","college":"Florida","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4702656.png","inj":null}
 ],
 "kevinmccullar": [
-  {"id":"4411057","name":"Kevin McCullar Jr.","team":"TOR","pos":"G","jersey":"9","ht":"6' 6\"","wt":"210 lbs","age":25,"dob":"2001-03-15T08:00Z","born":"San Antonio, TX","college":"Kansas","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4411057.png","inj":null}
+  {"id":"4411057","name":"Kevin McCullar Jr.","team":"TOR","pos":"G","jersey":"9","ht":"6' 6\"","wt":"210 lbs","age":25,"dob":"2001-03-15T08:00Z","born":"San Antonio, TX","college":"Kansas","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4411057.png","inj":{"status":"Day-To-Day","date":"2026-12-17T16:15Z"}}
 ],
 "collinmurrayboyles": [
-  {"id":"5093267","name":"Collin Murray-Boyles","team":"TOR","pos":"F","jersey":"30","ht":"6' 7\"","wt":"245 lbs","age":21,"dob":"2005-06-10T07:00Z","born":"Columbia, SC","college":"South Carolina","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5093267.png","inj":{"status":"Out","date":"2026-12-16T22:51Z"}}
+  {"id":"5093267","name":"Collin Murray-Boyles","team":"TOR","pos":"F","jersey":"30","ht":"6' 7\"","wt":"245 lbs","age":21,"dob":"2005-06-10T07:00Z","born":"Columbia, SC","college":"South Carolina","exp":2,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5093267.png","inj":{"status":"Out","date":"2026-12-17T21:22Z"}}
 ],
 "jakobpoeltl": [
   {"id":"3134908","name":"Jakob Poeltl","team":"TOR","pos":"C","jersey":"19","ht":"7' 0\"","wt":"253 lbs","age":31,"dob":"1995-10-15T07:00Z","born":"Vienna, Austria","college":"Utah","exp":11,"img":"https://a.espncdn.com/i/headshots/nba/players/full/3134908.png","inj":null}
@@ -1515,7 +1515,7 @@
   {"id":"4431785","name":"Scotty Pippen Jr.","team":"MEM","pos":"G","jersey":"1","ht":"6' 2\"","wt":"170 lbs","age":26,"dob":"2000-11-10T08:00Z","born":"Los Angeles, CA","college":"Vanderbilt","exp":5,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4431785.png","inj":null}
 ],
 "quintenpost": [
-  {"id":"4593016","name":"Quinten Post","team":"MEM","pos":"C","jersey":"41","ht":"7' 0\"","wt":"238 lbs","age":26,"dob":"2000-03-21T08:00Z","born":"Amsterdam, Netherlands","college":"Boston College","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4593016.png","inj":{"status":"Out","date":"2026-12-17T00:04Z"}}
+  {"id":"4593016","name":"Quinten Post","team":"MEM","pos":"C","jersey":"41","ht":"7' 0\"","wt":"238 lbs","age":26,"dob":"2000-03-21T08:00Z","born":"Amsterdam, Netherlands","college":"Boston College","exp":3,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4593016.png","inj":{"status":"Day-To-Day","date":"2026-12-17T23:19Z"}}
 ],
 "oliviermaxenceprosper": [
   {"id":"4595400","name":"Olivier-Maxence Prosper","team":"MEM","pos":"F","jersey":"18","ht":"6' 7\"","wt":"230 lbs","age":24,"dob":"2002-07-03T07:00Z","born":"Montreal, PQ","college":"Marquette","exp":4,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4595400.png","inj":null}
@@ -1584,7 +1584,7 @@
   {"id":"5281370","name":"Hannes Steinbach","team":"CHA","pos":"F","jersey":"22","ht":"6' 10\"","wt":"248 lbs","age":20,"dob":"2006-05-01T07:00Z","born":"Wurzburg, Germany","college":"Washington","exp":0,"img":"https://a.espncdn.com/i/headshots/nba/players/full/5281370.png","inj":null}
 ],
 "cobywhite": [
-  {"id":"4395651","name":"Coby White","team":"CHA","pos":"G","jersey":"3","ht":"6' 4\"","wt":"195 lbs","age":26,"dob":"2000-02-16T08:00Z","born":"Goldsboro, NC","college":"North Carolina","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395651.png","inj":null}
+  {"id":"4395651","name":"Coby White","team":"CHA","pos":"G","jersey":"3","ht":"6' 4\"","wt":"195 lbs","age":26,"dob":"2000-02-16T08:00Z","born":"Goldsboro, NC","college":"North Carolina","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4395651.png","inj":{"status":"Out","date":"2026-12-17T22:18Z"}}
 ],
 "grantwilliams": [
   {"id":"4066218","name":"Grant Williams","team":"CHA","pos":"F","jersey":"2","ht":"6' 7\"","wt":"236 lbs","age":28,"dob":"1998-11-30T08:00Z","born":"Charlotte, NC","college":"Tennessee","exp":8,"img":"https://a.espncdn.com/i/headshots/nba/players/full/4066218.png","inj":null}
