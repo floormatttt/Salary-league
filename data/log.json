@@ -1,4 +1,9 @@
 [
+{"ts":"2026-12-19T17:26:57.433Z","type":"Trade","teams":"Miami ↔ Phoenix","players":"Miami gets: Day'Ron Sharpe  |  Phoenix gets: 2029 2nd (Atlanta's), 2028 2nd (Dallas's), 2029 2nd (Miami's), 2028 1st (Indiana's)","details":"","status":"Logged"},
+{"ts":"2026-12-19T17:26:19.873Z","type":"Commissioner add","teams":"Phoenix","players":"Dru Smith","details":"New contract row in MIA block. Waiting on a commissioner","status":"⏳ Needs contract"},
+{"ts":"2026-12-19T17:25:44.212Z","type":"Commissioner add","teams":"New York","players":"Graham Ike","details":"New contract row in GSW block. Waiting on a commissioner","status":"⏳ Needs contract"},
+{"ts":"2026-12-19T17:25:35.746Z","type":"Commissioner add","teams":"New York","players":"Leonard Miller","details":"New contract row in CHI block (his old cap hold is still there). Waiting on a commissioner","status":"⏳ Needs contract"},
+{"ts":"2026-12-19T17:25:09.522Z","type":"Commissioner add","teams":"Phoenix","players":"Harrison Barnes","details":"New contract row in SAS block. Waiting on a commissioner","status":"⏳ Needs contract"},
 {"ts":"2026-12-18T01:36:26.874Z","type":"Trade","teams":"Atlanta ↔ Miami","players":"Atlanta gets: Jalen Duren  |  Miami gets: Lauri Markkanen, Allen Graves, 2027 1st (Toronto's), 2027 1st (Charlotte's)","details":"","status":"Logged"},
 {"ts":"2026-12-14T03:49:53.748Z","type":"Trade","teams":"Miami ↔ Minnesota","players":"Miami gets: Immanuel Quickley  |  Minnesota gets: Desmond Bane, 2027 1st (Orlando's)","details":"","status":"Logged"},
 {"ts":"2026-12-12T01:08:23.027Z","type":"Drop","teams":"New York","players":"Jonas Valančiūnas","details":"contract → cap hold; added to NYK cap holds","status":"Cap hold created"},
