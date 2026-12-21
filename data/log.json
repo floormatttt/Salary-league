@@ -1,4 +1,6 @@
 [
+{"ts":"2026-12-21T22:05:05.457Z","type":"Commissioner move","teams":"New Orleans ↔ Roster 13 (unmapped)","players":"Jamal Murray: Roster 13 (unmapped) → New Orleans","details":"","status":"Logged"},
+{"ts":"2026-12-21T22:03:01.617Z","type":"Commissioner move","teams":"New Orleans ↔ Roster 13 (unmapped)","players":"Jamal Murray: New Orleans → Roster 13 (unmapped)","details":"","status":"Logged"},
 {"ts":"2026-12-21T06:36:21.734Z","type":"Trade","teams":"Brooklyn ↔ Phoenix","players":"Brooklyn gets: Zion Williamson, Franz Wagner, 2029 2nd (Atlanta's), 2028 2nd (Dallas's), 2029 2nd (Phoenix's), 2029 2nd (Miami's)  |  Phoenix gets: Isaiah Hartenstein, Goga Bitadze, Tyrese Maxey, 2028 1st (Miami's)","details":"","status":"Logged"},
 {"ts":"2026-12-19T17:26:57.433Z","type":"Trade","teams":"Miami ↔ Phoenix","players":"Miami gets: Day'Ron Sharpe  |  Phoenix gets: 2029 2nd (Atlanta's), 2028 2nd (Dallas's), 2029 2nd (Miami's), 2028 1st (Indiana's)","details":"","status":"Logged"},
 {"ts":"2026-12-19T17:26:19.873Z","type":"Commissioner add","teams":"Phoenix","players":"Dru Smith","details":"New contract row in MIA block. Waiting on a commissioner","status":"⏳ Needs contract"},
