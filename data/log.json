@@ -1,4 +1,6 @@
 [
+{"ts":"2026-12-22T03:41:02.454Z","type":"Trade","teams":"Toronto ↔ San Antonio","players":"Toronto gets: Moussa Diabaté, Julian Champagnie  |  San Antonio gets: Jamal Shead, 2029 1st (Toronto's), 2029 1st (New Orleans's)","details":"","status":"Logged"},
+{"ts":"2026-12-22T03:39:48.596Z","type":"Trade","teams":"Milwaukee ↔ Los Angeles (C)","players":"Milwaukee gets: Myles Turner, Isaiah Stewart  |  Los Angeles (C) gets: Jrue Holiday, Grant Williams, 2027 1st (Chicago's)","details":"","status":"Logged"},
 {"ts":"2026-12-22T03:38:41.736Z","type":"Trade","teams":"Houston ↔ Oklahoma City","players":"Houston gets: Norman Powell, Jaxson Hayes  |  Oklahoma City gets: Jaren Jackson Jr., 2028 2nd (Cleveland's)","details":"","status":"Logged"},
 {"ts":"2026-12-22T03:38:18.243Z","type":"Commissioner add","teams":"Oklahoma City","players":"Trendon Watford","details":"New contract row in NOP block (his old cap hold is still there). Waiting on a commissioner","status":"⏳ Needs contract"},
 {"ts":"2026-12-22T03:36:20.874Z","type":"Commissioner add","teams":"Atlanta","players":"Blake Wesley","details":"New contract row in IND block. Waiting on a commissioner","status":"⏳ Needs contract"},
