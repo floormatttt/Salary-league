@@ -1,4 +1,7 @@
 [
+{"ts":"2026-12-22T03:38:41.736Z","type":"Trade","teams":"Houston ↔ Oklahoma City","players":"Houston gets: Norman Powell, Jaxson Hayes  |  Oklahoma City gets: Jaren Jackson Jr., 2028 2nd (Cleveland's)","details":"","status":"Logged"},
+{"ts":"2026-12-22T03:38:18.243Z","type":"Commissioner add","teams":"Oklahoma City","players":"Trendon Watford","details":"New contract row in NOP block (his old cap hold is still there). Waiting on a commissioner","status":"⏳ Needs contract"},
+{"ts":"2026-12-22T03:36:20.874Z","type":"Commissioner add","teams":"Atlanta","players":"Blake Wesley","details":"New contract row in IND block. Waiting on a commissioner","status":"⏳ Needs contract"},
 {"ts":"2026-12-21T22:05:05.457Z","type":"Commissioner move","teams":"New Orleans ↔ Roster 13 (unmapped)","players":"Jamal Murray: Roster 13 (unmapped) → New Orleans","details":"","status":"Logged"},
 {"ts":"2026-12-21T22:03:01.617Z","type":"Commissioner move","teams":"New Orleans ↔ Roster 13 (unmapped)","players":"Jamal Murray: New Orleans → Roster 13 (unmapped)","details":"","status":"Logged"},
 {"ts":"2026-12-21T06:36:21.734Z","type":"Trade","teams":"Brooklyn ↔ Phoenix","players":"Brooklyn gets: Zion Williamson, Franz Wagner, 2029 2nd (Atlanta's), 2028 2nd (Dallas's), 2029 2nd (Phoenix's), 2029 2nd (Miami's)  |  Phoenix gets: Isaiah Hartenstein, Goga Bitadze, Tyrese Maxey, 2028 1st (Miami's)","details":"","status":"Logged"},
