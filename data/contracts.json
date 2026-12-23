@@ -346,6 +346,7 @@
   {"id":337,"n":"Labaron Philon Jr.","nba":"PHI","sal":[6,6,6,6,"RFA",null,null],"st":["","","TO","TO","","",""],"det":"Rookie"},
   {"id":338,"n":"Adem Bona","nba":"PHI","sal":[4,4,4,"UFA",null,null,null],"st":["","","TO","","","",""],"det":""},
   {"id":339,"n":"Caleb Love","nba":"PHI","sal":[2,"RFA",null,null,null,null,null],"st":["","","","","","",""],"det":"Rookie"},
+  {"n":"Tyrese Maxey","nba":"PHI","sal":[null,null,null,null,null,null,null],"st":["","","","","","",""],"det":"PENDING — needs contract","id":489},
   {"id":340,"n":"Devin Booker","nba":"PHX","sal":[57.1,61,"UFA",null,null,null,null],"st":["","","","","","",""],"det":""},
   {"id":341,"n":"Miles Bridges","nba":"PHX","sal":[26.7,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
   {"id":342,"n":"Collin Gillespie","nba":"PHX","sal":[23.6,23.6,23.6,23.6,"UFA",null,null],"st":["","","","TO","","",""],"det":""},
