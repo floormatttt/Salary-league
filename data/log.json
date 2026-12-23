@@ -1,4 +1,5 @@
 [
+{"ts":"2026-12-23T02:17:22.115Z","type":"Drop","teams":"Phoenix","players":"Tyrese Maxey","details":"contract → cap hold; added to PHX cap holds","status":"Cap hold created"},
 {"ts":"2026-12-22T20:43:57.984Z","type":"Trade","teams":"Miami ↔ Phoenix","players":"Miami gets: Isaiah Hartenstein  |  Phoenix gets: Brook Lopez, Bennedict Mathurin, 2027 1st (Toronto's), 2027 1st (Charlotte's)","details":"","status":"Logged"},
 {"ts":"2026-12-22T19:53:35.571Z","type":"Trade","teams":"San Antonio ↔ Golden State","players":"San Antonio gets: Andrew Wiggins, 2029 1st (Indiana's)  |  Golden State gets: Jonathan Kuminga","details":"","status":"Logged"},
 {"ts":"2026-12-22T04:58:35.539Z","type":"Commissioner move","teams":"Phoenix ↔ Utah","players":"Tyrese Maxey: Utah → Phoenix","details":"","status":"Logged"},

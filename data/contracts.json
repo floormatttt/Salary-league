@@ -335,7 +335,7 @@
   {"id":326,"n":"Noah Penda","nba":"ORL","sal":[2,"RFA",null,null,null,null,null],"st":["","","","","","",""],"det":"Rookie"},
   {"id":327,"n":"Joel Embiid","nba":"PHI","sal":[59,35,35,"UFA",null,null,null],"st":["","","","","","",""],"det":"Ext 27-28"},
   {"id":328,"n":"Jaylen Brown","nba":"PHI","sal":[57.1,61,65,"UFA",null,null,null],"st":["MAX","MAX","MAX","","","",""],"det":""},
-  {"id":329,"n":"Tyrese Maxey","nba":"PHI","sal":[40.8,43.6,46.4,"UFA",null,null,null],"st":["MAX","MAX","MAX","","","",""],"det":""},
+  {"id":329,"n":"Tyrese Maxey (cap hold)","nba":"PHI","sal":[40.8,43.6,46.4,"UFA",null,null,null],"st":["MAX","MAX","MAX","","","",""],"det":""},
   {"id":330,"n":"LeBron James","nba":"PHI","sal":[30,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
   {"id":331,"n":"Kentavious Caldwell-Pope","nba":"PHI","sal":[16.6,"UFA",null,null,null,null,null],"st":["","","","","","",""],"det":""},
   {"id":332,"n":"Anfernee Simons","nba":"PHI","sal":[15.3,15.3,15.3,15.3,"UFA",null,null],"st":["","","","","","",""],"det":""},
