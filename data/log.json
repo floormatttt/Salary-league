@@ -1,4 +1,5 @@
 [
+{"ts":"2026-12-25T09:10:48.975Z","type":"Trade","teams":"Milwaukee ↔ Denver","players":"Milwaukee gets: Kyle Kuzma, Paul Reed, 2029 2nd (Philadelphia's), 2027 2nd (Utah's)  |  Denver gets: Noah Clowney, Javon Small, Jaden Bradley","details":"","status":"Logged"},
 {"ts":"2026-12-23T20:02:38.807Z","type":"Drop","teams":"New York","players":"Vince Williams Jr.","details":"contract → cap hold; added to NYK cap holds","status":"Cap hold created"},
 {"ts":"2026-12-23T19:56:29.497Z","type":"Trade","teams":"Indiana ↔ New York","players":"Indiana gets: Nikola Vučević  |  New York gets: Josh Green, Vince Williams Jr., Jonathan Mogbo","details":"","status":"Logged"},
 {"ts":"2026-12-23T18:03:05.031Z","type":"Trade","teams":"New Orleans ↔ San Antonio","players":"New Orleans gets: Mario Hezonja, Karlo Matković  |  San Antonio gets: 2029 2nd (New Orleans's)","details":"","status":"Logged"},
